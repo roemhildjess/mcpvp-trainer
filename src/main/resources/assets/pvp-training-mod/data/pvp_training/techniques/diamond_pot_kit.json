@@ -1,0 +1,15 @@
+{
+  "mode": "Diamond Pot",
+  "category": "Kit",
+  "techniques": [
+    {
+      "id": "kit",
+      "name": "Erweitertes Kit",
+      "type": "Kit",
+      "description": "Regeneration I, Strength II, Speed II, Instant Health II, voll verzauberte Diamant-Rüstung und -Axt, optional Bow mit Pfeilen, +33 % Schadens-Boost. (Für 'Netherite Pot' dieselbe Struktur mit Netherite-Waffen/-Rüstung; für 'Diamond Pot' ohne +33 % bzw. nach Kit-Definition der jeweiligen Map.)",
+      "cooldownTicks": 0,
+      "whenUseful": "Als Start-Kit",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

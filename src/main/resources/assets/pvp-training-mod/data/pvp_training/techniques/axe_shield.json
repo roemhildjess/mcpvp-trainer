@@ -1,0 +1,33 @@
+{
+  "mode": "Only Axe",
+  "category": "Schild-/Stun-/Disengage-Techniken",
+  "techniques": [
+    {
+      "id": "stun",
+      "name": "Stun (häufigster Shield-Disable)",
+      "type": "Stun",
+      "description": "Gegner-Schild schnell doppelt anklicken; ca. 3 Blöcke Abstand; während der Technik straffen (riskant, optional); immer stunden, wenn der Gegner rückwärts läuft.",
+      "cooldownTicks": 20,
+      "whenUseful": "Für Shield-Disable",
+      "whenNotUseful": "Bei niedrigem Ping"
+    },
+    {
+      "id": "momentum_break",
+      "name": "Momentum Break",
+      "type": "Stun",
+      "description": "springen und beim Beginn des Abstiegs das Gegner-Schild doppelt anklicken; Ziel: beim Autohit auf den Boden treffen statt zurückgeschubst zu werden.",
+      "cooldownTicks": 20,
+      "whenUseful": "Bei hohem Ping",
+      "whenNotUseful": "Bei niedrigem Ping"
+    },
+    {
+      "id": "instant_shielding",
+      "name": "Instant Shielding",
+      "type": "Stun",
+      "description": "direkt nach eigenem Treffer/Stun schilden; stark ping-abhängig.",
+      "cooldownTicks": 20,
+      "whenUseful": "Nach eigenem Treffer",
+      "whenNotUseful": "Bei niedrigem Ping des Gegners"
+    }
+  ]
+}

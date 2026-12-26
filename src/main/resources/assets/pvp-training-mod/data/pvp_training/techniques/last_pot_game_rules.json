@@ -1,0 +1,42 @@
+{
+  "mode": "Netherite Pot",
+  "category": "Kit und Grundmechanik",
+  "techniques": [
+    {
+      "id": "kit",
+      "name": "Kit",
+      "type": "Kit",
+      "description": "volle Netherite-Rüstung (Prot 4, Unbreaking 3, Mending), maxed Netherite-Schwert ohne Fire Aspect, Strength-II- und Swiftness-II-Potionen, Healing-II-Potionen, 1 Stack Golden Apples, 3 Totems, 2 Stacks XP-Bottles.",
+      "cooldownTicks": 0,
+      "whenUseful": "Als Start-Kit",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "golden_apple",
+      "name": "Golden Apple",
+      "type": "Utility",
+      "description": "4 Hunger (2 Stäbchen), Regen II für 5 s, Absorption 2 min (2 zusätzliche Herzen als Puffer).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Regen und Absorption",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "totem",
+      "name": "Totem",
+      "type": "Utility",
+      "description": "verhindert Tod, entfernt alle Status-Effekte (pos. und neg.), gibt Regen II (Java 40 s / Bedrock 45 s), Fire Resistance I 40 s, Absorption II 5 s.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Überleben",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "xp_bottles",
+      "name": "XP-Bottles (Bottles o' Enchanting)",
+      "type": "Utility",
+      "description": "rechts-klicken werfen, auf Boden → zerbrechen und XP-Orb 3–11 XP (Ø 7); primär zum Menden; stehen bleiben/blocken, damit XP auf dich geht.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Menden",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

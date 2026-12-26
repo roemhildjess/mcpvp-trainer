@@ -1,0 +1,33 @@
+{
+  "mode": "Only Axe",
+  "category": "Spacing-/Bewegungs- und Bait-Techniken",
+  "techniques": [
+    {
+      "id": "niiners_hook",
+      "name": "Niiners Hook",
+      "type": "Spacing",
+      "description": "S-D-W-A in dieser Reihenfolge drücken und treffen; Rückwärts-Bewegung zwingt den Gegner, sich neu zu justieren; dann nach rechts straffen und vorwärts für 3-Block-Range.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für optimales Spacing",
+      "whenNotUseful": "Immerwährendes Nutzen"
+    },
+    {
+      "id": "fake_out_bait",
+      "name": "Fake Out Baiting",
+      "type": "Escape",
+      "description": "zurückblicken und schnell wieder nach vorn drehen, während man sich dem Gegner nähert; mehrfach schnell wiederholen; Ziel: Gegner schwing/schießt, bevor du im Range bist.",
+      "cooldownTicks": 0,
+      "whenUseful": "Gegen defensive Gegner",
+      "whenNotUseful": "Wenn Gegner aggressiv ist"
+    },
+    {
+      "id": "punish_crit_ax",
+      "name": "Punish Crit (pCrit)",
+      "type": "Damage",
+      "description": "die vertikale KB, die man vom getroffen werden bekommt, nutzen und während des Abstiegs criten; straffen + spacing kombinieren; funktioniert auf jedem Ping.",
+      "cooldownTicks": 0,
+      "whenUseful": "Nach Treffer",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

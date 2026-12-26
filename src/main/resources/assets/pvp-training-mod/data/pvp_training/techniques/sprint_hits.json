@@ -1,0 +1,61 @@
+{
+  "mode": "Only Sword",
+  "category": "Core- und Intermediate-Techniken",
+  "techniques": [
+    {
+      "id": "sprint_stun",
+      "name": "Sprint-Stun",
+      "type": "Stun",
+      "description": "Sprinten + Schlag; hält Sprint für weitere Treffer nötig; Sprint-Reset-Mechaniken:",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Um Gegner für folgende Treffer zu stunnen",
+      "whenNotUseful": "Wenn Sprint nicht gehalten werden soll",
+      "typicalCounters": "W-Taps, S-Taps, Crouch-Tap"
+    },
+    {
+      "id": "sprint_stun_combo",
+      "name": "Sprint-Stun Combo",
+      "type": "Stun",
+      "description": "mit Strafe oder gerader Linie, ca. 3 Blöcke Abstand, perfekte Timing-Treffer",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Für kontrolliertes Stun bei korrekter Ausführung",
+      "whenNotUseful": "Gegen Jump Reset / Hit Select schlecht",
+      "typicalCounters": "Jump Reset, Hit Select"
+    },
+    {
+      "id": "w_release_crit",
+      "name": "W-Release Crit",
+      "type": "Damage",
+      "description": "springen und während des Falls schlagen, W vor dem Schlag loslassen (bricht Sprint-Hit ab) → Crit",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Für maximalen Schaden ab erstem Schlag",
+      "whenNotUseful": "Wenn Kontrolle wichtiger als Schaden",
+      "typicalCounters": "Timing variiert: später W = mehr Reichweite, weniger KB"
+    },
+    {
+      "id": "crit_deflection",
+      "name": "Crit Deflection",
+      "type": "Knockaway",
+      "description": "Gegner direkt nach seinem Crit auf dich schlagen lassen (Sprinthit) → er wird weggeschubst",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Vs. Standard Crits / Double Crits",
+      "whenNotUseful": "Vs. NoKb Crits schlecht",
+      "typicalCounters": "Positionierung beachten"
+    },
+    {
+      "id": "punish_crit",
+      "name": "Punish Crit",
+      "type": "Damage",
+      "description": "nach eingehendem Knockback ausnutzen und als Crit schlagen (während des Falls)",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Als Setup für Double Crit / NoKb Crit",
+      "whenNotUseful": "Allein selten gut",
+      "typicalCounters": "Gegner Punish/NoKb gehen"
+    }
+  ]
+}

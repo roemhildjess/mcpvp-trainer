@@ -1,0 +1,42 @@
+{
+  "mode": "Crystal",
+  "category": "Playstyles",
+  "techniques": [
+    {
+      "id": "drain",
+      "name": "Drain",
+      "type": "Utility",
+      "description": "länger überleben, Gegner items verbrauchen lassen, eigenes Stock halten; Gegner unter Slow Falling halten (kann nicht pearl/kristallisieren), Totems sicher poppen und nach Double-Taps suchen, Anchors/Pearls sparsam (z. B. hinter dir ankern beim Laufen). Gewinnt durch bessere Gear-Verwaltung; wenn er panisch/läuft wird, aggressiv finishen. Inventar-Management wichtig, Hotbar sauber.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für längere Überleben",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "aggressive",
+      "name": "Aggressive",
+      "type": "Damage",
+      "description": "nach Poppen rein pearlent und Druck halten; Anchor + Kristall-Kombos für schnelle Kills; um die HP spielen, aber Schaden tauschen dürfen. Kontrolliert den Kampf und erzwingt Fehler; nicht überdehnen.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Druckaufbau",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "counter",
+      "name": "Counter",
+      "type": "Utility",
+      "description": "auf seinen ersten Zug warten und hart bestrafen; Slow Falling nutzen, um Flucht zu stören; in schlechte Plays locken und dann kristallisieren/ankern; Heilung aufbauen, um Schwäche zu täuschen und Fallen zu stellen. Perfekt gegen aggressive Spieler, rettet Gear und bestraft unsaubere Plays; Vorsicht: zu langsam, wenn der Gegner einfach läuft – wissen, wann umschalten.",
+      "cooldownTicks": 0,
+      "whenUseful": "Gegen aggressive Spieler",
+      "whenNotUseful": "Wenn Gegner läuft"
+    },
+    {
+      "id": "fazit",
+      "name": "Fazit",
+      "type": "Utility",
+      "description": "die besten Spieler mischen alle drei; an den Fight anpassen, Terrain nutzen, PvP = smartes Spielen, nicht nur schnelles Klicken.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Game Sense",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

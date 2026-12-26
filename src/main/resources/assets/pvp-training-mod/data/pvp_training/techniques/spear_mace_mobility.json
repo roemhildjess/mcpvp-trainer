@@ -1,0 +1,24 @@
+{
+  "mode": "Spear Mace",
+  "category": "Wind-Charge-/Elytra-Kombination und Aim/Timing",
+  "techniques": [
+    {
+      "id": "wind_elytra_combo",
+      "name": "Wind-Charge-/Elytra-Kombination",
+      "type": "Utility",
+      "description": "Wind-Charge-Boost für Zug/Distanz, Pearl Catch für Höhenvorteil, dann Mace-Slam; Mace-Slam nur ohne Elytra in der Hand (Mechanik-Check).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Mobility-Kombos",
+      "whenNotUseful": "Wenn Elytra in der Hand"
+    },
+    {
+      "id": "aim_timing",
+      "name": "Aim-/Timing-Training für Wurf-Ziel",
+      "type": "Utility",
+      "description": "Wurf auf bewegte Ziele, Wurf → Mace-Kombo-Zwei-Schritt-Drills, Cooldown-Rhythmus trainieren.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Übung",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

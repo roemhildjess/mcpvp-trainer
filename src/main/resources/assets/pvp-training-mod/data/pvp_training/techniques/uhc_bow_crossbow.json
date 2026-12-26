@@ -1,0 +1,24 @@
+{
+  "mode": "UHC",
+  "category": "Bow / Crossbow",
+  "techniques": [
+    {
+      "id": "bowing",
+      "name": "Bowing",
+      "type": "Damage",
+      "description": "wichtig für Chip-Damage und Sicherheit.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Range-Schaden und Sicherheit",
+      "whenNotUseful": "Immer nah im Kampf"
+    },
+    {
+      "id": "chip_damage",
+      "name": "Chip Damage",
+      "type": "Damage",
+      "description": "wenn Gegner 'gap' macht, schießen, um HP oder Absorption zu senken – aber Absorption nicht wegnehmen, wenn er sofort wieder essen kann; ideal HP wegnehmen, wenn er keine Absorption hat.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für HP-Reduktion",
+      "whenNotUseful": "Wenn er sofort essen kann"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "mode": "Netherite Pot",
+  "totalTechniques": 23,
+  "techniqueIds": [
+    "kit",
+    "golden_apple",
+    "totem",
+    "xp_bottles",
+    "gapping",
+    "perfect_gap",
+    "counter_gap_momentum_gap",
+    "high_ping_gap",
+    "strafing",
+    "s_tapping",
+    "baiting_last_pot",
+    "backstabbing_last_pot",
+    "gapping_combinations",
+    "mending",
+    "first_mend_last_pot",
+    "second_mend_last_pot",
+    "mending_tips",
+    "aggressive_early",
+    "aggressive_late",
+    "defensive_movement",
+    "resources",
+    "totem_agro_timing",
+    "totem_phases"
+  ]
+}

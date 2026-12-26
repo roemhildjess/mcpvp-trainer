@@ -1,0 +1,48 @@
+{
+  "mode": "Only Sword",
+  "category": "Defensive / Bewegung / Counters",
+  "techniques": [
+    {
+      "id": "hit_dodging",
+      "name": "Hit Dodging",
+      "type": "Escape",
+      "description": "zurückgehen, bevor er in Range ist, aus richtiger Distanz und gutem Timing; defensiv spielen, damit er dich schwerer trifft; nach erfolgreichem Dodge Stun-Combo oder Crit; wird durch Falling Sprinthit ausgespielt.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Defensive Positionierung",
+      "whenNotUseful": "Wenn Gegner nah ist",
+      "typicalCounters": "Falling Sprinthit"
+    },
+    {
+      "id": "baits",
+      "name": "Baits",
+      "type": "Escape",
+      "description": "zu ihm laufen/springen, ihn reagieren lassen, dann sofort zurückgehen → Hit-Advantage; beste Antwort auf defensive Gegner.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Gegen defensive Gegner",
+      "whenNotUseful": "Wenn Gegner aggressiv ist",
+      "typicalCounters": "Aggressive Gegner"
+    },
+    {
+      "id": "turn_back",
+      "name": "Turn Back",
+      "type": "Movement",
+      "description": "zurückdrehen, ausweichen, wieder zur Seite drehen und angreifen (besser Crit); auch mitten in der Kette für kurze Fenster.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Für kurze Angriffsfenster",
+      "whenNotUseful": "Immerwährendes Drehen"
+    },
+    {
+      "id": "escaping_stun",
+      "name": "Escaping Stun-Hits",
+      "type": "Escape",
+      "description": "(1) S halten (Standard), (2) S-Hold-Jump (KB erhöhen, nur bei Schäden, die man vorher beugen kann, vor allem hohe MS), (3) komplett umdrehen und laufen.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Um Stun zu entkommen",
+      "whenNotUseful": "Immerwährendes Entkommen"
+    }
+  ]
+}

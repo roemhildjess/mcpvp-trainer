@@ -1,0 +1,42 @@
+{
+  "mode": "Netherite Pot",
+  "category": "Playstyles (Aggression, Defense, Adaptabilität)",
+  "techniques": [
+    {
+      "id": "aggressive_early",
+      "name": "Aggressive early",
+      "type": "Damage",
+      "description": "Druck aufbauen, bevor Gegner stabilisiert; schnelle Hits/Kette, Quick Trades mit Gear-Vorteil (Heal-Pots), aggressiv strafen (W+A, W+D), Baiten gegen defensive Pots früh.",
+      "cooldownTicks": 0,
+      "whenUseful": "Früh im Duell",
+      "whenNotUseful": "Spät im Duell"
+    },
+    {
+      "id": "aggressive_late",
+      "name": "Aggressive late",
+      "type": "Damage",
+      "description": "Timing/Präzision statt Brute Force; Kontrolle nehmen, wenn Gegner Pots wenig hat; nur notwendig potten; Sprint-Hit-Gaps (drücken + heilen für Distanz); Backstabs, wenn er gappt/pottet (hinterher kombinieren).",
+      "cooldownTicks": 0,
+      "whenUseful": "Spät im Duell",
+      "whenNotUseful": "Früh im Duell"
+    },
+    {
+      "id": "defensive_movement",
+      "name": "Defensive Movement mit Aggression",
+      "type": "Movement",
+      "description": "Mirror Gapping (gleichzeitig gapen → Heilungs-Vorteil neutralisieren), S-Tap-Escapes (Combo brechen, zurück), Healing-Reads (Pott-/Gap-Gewohnheiten beobachten; über-heilen oder verzögern → mit Druck bestrafen).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für defensive Position",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "resources",
+      "name": "Ressourcen",
+      "type": "Utility",
+      "description": "nicht potten-spammen, nur in Gefahr heilen; beste Pots (z. B. Insta II) für die Endphase oder wenn du aggressiv und Durability gewinnen kannst; Cooldowns nicht früh verbrauchen; im Kopf tracken und richtig rotieren.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Ressourcenmanagement",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

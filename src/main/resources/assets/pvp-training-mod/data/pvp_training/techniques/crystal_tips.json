@@ -1,0 +1,87 @@
+{
+  "mode": "Crystal",
+  "category": "Kit-/Kampf-Tipps",
+  "techniques": [
+    {
+      "id": "knockback_1_vs_2",
+      "name": "Knockback 1 statt 2",
+      "type": "Utility",
+      "description": "KB 1 hält ihn näher → doppelt kristallieren leichter; KB 2 schleust ihn oft zu weit weg.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Doppel-Kristalle",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "saturation",
+      "name": "Voll Saturation halten",
+      "type": "Utility",
+      "description": "Hunger voll + glowing: schnelleres Heilen, schwerer poppen, besonders in Drain-Fights; AppleSkin-Mod zeigt Saturation.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Heilung",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "totem_keybind",
+      "name": "Totem-Keybind nahe den Fingern",
+      "type": "Utility",
+      "description": "nah an Movement/Hotbar → schnelleres Re-Totem, Hand stirbt nicht bei langen Duellen.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für schnelles Re-Totem",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "netherite_vs_diamond",
+      "name": "Netherite statt Diamant",
+      "type": "Utility",
+      "description": "weniger KB, weniger Schaden, länger hält; Diamant bricht schneller und wirft mehr weg.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für längere Kampfzeiten",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "re_totem",
+      "name": "Re-Totem schnell",
+      "type": "Utility",
+      "description": "Inventar öffnen, Totem in Hotbar scrollen, dann in Off-Hand schieben (schneller/sauberer als direkt von Inventar in Off-Hand ziehen).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für schnelles Re-Totem",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "head_bob",
+      "name": "Head Bob = schnelleres Crystalling",
+      "type": "Utility",
+      "description": "hin und her schauen beim Crystalling platziert/breucht Kristalle fast doppelt so schnell; besser bei hohem Ping, hilft auch bei niedrigem.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für schnelles Crystalling",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "jump_before_hit",
+      "name": "Vor Kristall-Treffer springen",
+      "type": "Utility",
+      "description": "springen, bevor ein Kristall trifft → man wird nicht nach oben geschleudert, sondern nur zurückgeschubst → weniger Schaden, kein Luft-Combo.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für weniger Schaden",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "shield_axe_break",
+      "name": "Schild mit Axt brechen",
+      "type": "Utility",
+      "description": "gegen Spam-Schild mit Axt treffen → Schild 5 s deaktiviert → dann kristallisieren/meleen ohne Block; Axt immer dabei haben.",
+      "cooldownTicks": 0,
+      "whenUseful": "Gegen Spam-Schild",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "ledge_dash_tips",
+      "name": "Ledge Dash",
+      "type": "Utility",
+      "description": "nahe Hole-Rand ausweichen: wenn Gegner <3 Blöcke → Anchor auf ihn für Schaden, dann schnell pearl weg; manchmal bewusst in den Hole pearlen, wenn man Nahkampf will; Situation lesen.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Hole-Fights",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

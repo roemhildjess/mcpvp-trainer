@@ -1,0 +1,24 @@
+{
+  "mode": "UHC",
+  "category": "Cooldown Tricks",
+  "techniques": [
+    {
+      "id": "normal_cooldown_trick",
+      "name": "Normaler Cooldown Trick",
+      "type": "Utility",
+      "description": "Schwert halten → auf Axt wechseln → sofort klicken. Ergebnis: Schild abschalten UND Schaden machen. Der Treffer macht dann wie Sharpness-1-Schwert (weil Basis-Schaden des ersten Items + Einfügen der Eingenschaften des zweiten), obwohl das Schwert Sharpness 4 hat.",
+      "cooldownTicks": 0,
+      "whenUseful": "Um Schild abzuschalten und Schaden zu machen",
+      "whenNotUseful": "In regulären Kämpfen"
+    },
+    {
+      "id": "extra_damage_cooldown_trick",
+      "name": "Extra-Damage Cooldown Trick",
+      "type": "Damage",
+      "description": "Axt halten → auf Schwert wechseln → sofort klicken → macht Schaden wie Sharpness-4-Axt (also +1/2 Herz, damit 2-Herz-Crits möglich sind; nicht alle Treffer sind 2-Herz, manche 1,5-Herz). UHC ist der einzige Modus, in dem das funktioniert, weil in allen anderen Modi Axt und Schwert gleiche Sharpness haben.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für zusätzliche Schadens-Potenzial",
+      "whenNotUseful": "In anderen Modi"
+    }
+  ]
+}

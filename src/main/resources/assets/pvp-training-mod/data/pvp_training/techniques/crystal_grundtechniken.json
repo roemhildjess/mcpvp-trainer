@@ -1,0 +1,78 @@
+{
+  "mode": "Crystal",
+  "category": "Grundtechniken",
+  "techniques": [
+    {
+      "id": "hit_crystal",
+      "name": "Hit Crystal",
+      "type": "Damage",
+      "description": "mit Schwert treffen und auf KB des Gegners warten; dann Obby bauen und kristallieren, während er schwebt → poppt ihn; mit Slow Falling deutlicher.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Poppen",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "how_to_shield",
+      "name": "How to Shield",
+      "type": "Utility",
+      "description": "Kristallplatzierung vorhersagen, schieben und Schild hoch halten; Kristall direkt ansehen bei richtigem Timing → Schild blockt den meisten Schaden; gleiche Höhe wie der Kristall hilft stark.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Schadensabwehr",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "safe_anchor",
+      "name": "Safe Anchoring",
+      "type": "Utility",
+      "description": "vor Detonation Obsidian vor sich bauen (Schutz gegen Blast); bei korrekt ausgeführt kein Schaden; kann mit Rainbow über Obsidian kombiniert werden, wenn die KB-Trajektorie es zulässt.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für sicheres Ankern",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "pearl_catch",
+      "name": "Pearl Catch",
+      "type": "Stun",
+      "description": "Ort vorhersagen, wo der Gegner pearlen wird, kurz vor seinem Landen Kristall dort platzieren → Kristall explodiert bei Ankunft → Überraschungspop.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Pearl-Catch",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "no_damage_tick",
+      "name": "No Damage Tick",
+      "type": "Stun",
+      "description": "wird keine Damage-Tick ausgelöst, kommt der Gegner nicht durch zwei Kristalle poppt; der erste muss während des Ticks treffen, für einen echten Double Pop.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Double Pop",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "ledge_dash",
+      "name": "Ledge Dash",
+      "type": "Movement",
+      "description": "pearlen ans Ende, schnell landen, sofort kristallieren; glatt, aggressiv, perfekt für Überraschungspops bei sauberem Timing.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Überraschungspops",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "fire_tick",
+      "name": "Fire Tick",
+      "type": "Utility",
+      "description": "in Hole-Fights nützlich (Anchors setzen Feuer); bei Feuer 0,5-s-Damage-Ticks, und solange man Schaden nimmt, wird man nicht zurückgeschubst.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Hole-Fights",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "fake_pearl",
+      "name": "Fake Pearl",
+      "type": "Utility",
+      "description": "Pearl weit hinten (10–20 Blöcke) werfen, bevor sie landet, zweite Pearl zum eigentlichen Ziel → Gegner schaut die falsche Richtung (Aggro oder Flucht).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Fehl-Agro",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

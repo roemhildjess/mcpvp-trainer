@@ -1,0 +1,16 @@
+{
+  "mode": "Aim Training",
+  "totalTechniques": 10,
+  "techniqueIds": [
+    "evaluation",
+    "bot_or_virtual_targets",
+    "cooldown_reset",
+    "static_targets",
+    "moving_targets",
+    "flick_training",
+    "tracking",
+    "reaction_time",
+    "crosshair_control",
+    "combinations"
+  ]
+}

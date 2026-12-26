@@ -1,0 +1,42 @@
+{
+  "mode": "Only Axe",
+  "category": "Hinterhänd-Techniken (Backstabs)",
+  "techniques": [
+    {
+      "id": "backstab",
+      "name": "Backstab (klassisch)",
+      "type": "Damage",
+      "description": "hinter den Gegner springen und criten; gut gegen lange, langweilige Schild-Duelle.",
+      "cooldownTicks": 20,
+      "whenUseful": "Gegen Schild-Duelle",
+      "whenNotUseful": "Wenn Gegner agil ist"
+    },
+    {
+      "id": "swaeshie",
+      "name": "Swaeshie",
+      "type": "Damage",
+      "description": "hinter den Gegner laufen und schlagen (kein Crit); besonders gut, wenn der Gegner beim Stun seinen Double Click verfehlt.",
+      "cooldownTicks": 20,
+      "whenUseful": "Nach fehlgeschlagenen Stuns",
+      "whenNotUseful": "Immerwährendes Nutzen"
+    },
+    {
+      "id": "momentum_backstab",
+      "name": "Momentum Backstab",
+      "type": "Damage",
+      "description": "shield-dancen, um Geschwindigkeit aufzubauen; bei genug Momentum hinter den Gegner springen und während des Aufwärtslaufs schlagen; kein Crit.",
+      "cooldownTicks": 20,
+      "whenUseful": "Mit genug Momentum",
+      "whenNotUseful": "Ohne Momentum"
+    },
+    {
+      "id": "sham",
+      "name": "Sham",
+      "type": "Damage",
+      "description": "nach eingehendem Treffer/Stun hinter den Gegner springen und criten; so schnell wie möglich; nicht oft nutzen (wird vorhersehbar).",
+      "cooldownTicks": 20,
+      "whenUseful": "Nach Treffer/Stun",
+      "whenNotUseful": "Oft nutzen"
+    }
+  ]
+}

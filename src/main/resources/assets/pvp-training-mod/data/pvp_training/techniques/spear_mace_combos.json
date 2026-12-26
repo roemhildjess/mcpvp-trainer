@@ -1,0 +1,33 @@
+{
+  "mode": "Spear Mace",
+  "category": "Speer + Mace Kombination und Distanzwechsel",
+  "techniques": [
+    {
+      "id": "spear_mace_finish",
+      "name": "Speer-Setup + Mace-Finisher",
+      "type": "Damage",
+      "description": "Wurf, um Gegner in Position/KB zu bringen, sofort Mace-Slam oder Nahkampf-Treffer; Distanzwechsel sauber planen (Wurf-Reichweite vs. Slam-Reichweite).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Kombos",
+      "whenNotUseful": "Wenn kein Followup erreichbar ist"
+    },
+    {
+      "id": "distance_switch",
+      "name": "Distanzwechsel",
+      "type": "Spacing",
+      "description": "Nah/Far-Zustände explizit im Bot-Modell; Speer für Far, Mace für Nah; Wechsel nur, wenn Cooldown/Reichweite es zulässt (sonst ruhig weiter Speer).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Distanzmanipulation",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "stun_kb_setup",
+      "name": "Stun-/KB-Setup über Speer",
+      "type": "Stun",
+      "description": "Wurf setzt KB/Timing auf, dann Mace-Slam für Burst; Ziel: Stun oder Wegstoßen, das dem Mace-Followup die richtige Position/Spinung gibt.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Stun-Setup",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

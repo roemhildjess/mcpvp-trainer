@@ -1,0 +1,24 @@
+{
+  "mode": "Spear Mace",
+  "category": "Speer-Wurf und Cooldowns",
+  "techniques": [
+    {
+      "id": "spear_throw",
+      "name": "Speer-Wurf (Distanz, Charge, Wurf-Timing)",
+      "type": "Damage",
+      "description": "Wurf aus voller/nach ladeter Distanz; Wurf-Timing so, dass der Treffer in der Range bleibt und der Mace-Followup noch erreichbar ist.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Wurf aus voller Distanz",
+      "whenNotUseful": "Wenn Mace-Followup nicht erreichbar ist"
+    },
+    {
+      "id": "spear_cooldown",
+      "name": "Speer-Cooldown-/Reload-Timing",
+      "type": "Utility",
+      "description": "Cooldowns und Ladezeiten tracken; Wurf nicht früh verbrauchen, wenn der Mace-Followup (der meist den Schaden bringt) erst nach dem Cooldown kommt.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für konsistentes Kombos",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

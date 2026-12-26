@@ -1,0 +1,24 @@
+{
+  "mode": "Crystal",
+  "category": "Advanced: Damage Ticks und Fire Tick Abuse",
+  "techniques": [
+    {
+      "id": "damage_ticks",
+      "name": "Damage Ticks (1.20+)",
+      "type": "Utility",
+      "description": "kleine Schadensmomente über Zeit (Feuer, Gift) → weniger KB oder bessere Treffer-Timings. Konsistente Ticks (Feuer/Gift) gut bei hohem Ping (Kontrolle trotz Lag); steuerbare Ticks (z. B. Pearl-Flash) besser bei niedrigem Ping (absichtlich Schaden nehmen, um KB zu vermeiden – braucht Timing und Aufmerksamkeit).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Tick-Timing",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "fire_tick_abuse",
+      "name": "Fire Tick Abuse",
+      "type": "Utility",
+      "description": "Feuer → KB-Resistenz während der roten Flash → stehen bleiben und Kontrolle behalten (typisch in Hole-Fights). Achtung: (1) Hit-Timing: während der 0,5-s-Flash kein KB möglich; direkt nach Flash-Ende und vor dem nächsten Tick treffen, um die No-KB-Einrichtung zu brechen. (2) Totens ruinieren den Fire Tick: Totem = Fire Resistance → kein Feuer-Tick mehr; und nie Fire Resistance trinken in Crystal (macht eher leichter KB-bar).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Fire-Tick-Kontrolle",
+      "whenNotUseful": "Bei niedrigem Ping"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "mode": "Diamond SMP",
+  "totalTechniques": 10,
+  "categories": {
+    "Kit, Lern- und Praxis-Hinweise": 3,
+    "Utilities": 4,
+    "Webbing (fundamental für DSMP)": 3,
+    "Schild-Duell in 1.21 ('no-stun' nach Schild-Block)": 3,
+    "Haupt-Playstyle (kämpforientiert, Utilities konservieren, Durability drainen)": 3,
+    "Counter-Playstyles": 2,
+    "Implementierungshinweise für DSMP": 4
+  },
+  "techniqueIds": [
+    "kit", "learning_order", "practice",
+    "blocks", "water", "pearls", "wind_charges",
+    "hit_crit_web", "predict_web", "web_draining",
+    "no_stun_shield_duell", "stun_webs", "disabling_tactics",
+    "passiv_offen", "smart_chasing", "speed_strafing",
+    "high_ms_counter", "utility_scharf_counter"
+  ]
+}

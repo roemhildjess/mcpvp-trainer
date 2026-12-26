@@ -1,0 +1,33 @@
+{
+  "mode": "Mace",
+  "category": "Strategien / Techniken",
+  "techniques": [
+    {
+      "id": "stun_slam",
+      "name": "Stun Slam",
+      "type": "Stun",
+      "description": "Positionieren im Trefferreich, aber außerhalb des 180°-Block-Bogens des Schilds; Schild niedrig/brechen lassen; sofort Mace-Treffer (hoher Schaden) → kann den Kampf sofort kippen. Timing und Position sind entscheidend.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für sofortigen Kampf-Kippen",
+      "whenNotUseful": "Wenn Schild voll hoch ist"
+    },
+    {
+      "id": "attribute_swapping",
+      "name": "Attribute Swapping (Breach Swapping)",
+      "type": "Strategy",
+      "description": "normal mit Hauptwaffe angreifen, direkt bevor man getroffen wird auf die Breach-Mace wechseln → Cooldown der Breach-Mace reduziert und Sonderattribute greifen, obwohl das Kit für Schwerte/Axte gebaut ist ('Swing as you switch'-Prinzip).",
+      "cooldownTicks": 0,
+      "whenUseful": "Im richtigen Timing vor Treffer",
+      "whenNotUseful": "Immerwährendes Switching"
+    },
+    {
+      "id": "xp_bottles",
+      "name": "XP-Bottles",
+      "type": "Utility",
+      "description": "Schild-Recovery (Gegner shield-rains, dein Schild bricht fast → Bottles zum Menden/Durability zurückholen) und Armor-Sustain (lange Fights, niedrige Wind Charges, Durability runter → reparieren und länger im Kampf bleiben).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Schild- und Rüstungssustain",
+      "whenNotUseful": "Bei kurzen Fights"
+    }
+  ]
+}

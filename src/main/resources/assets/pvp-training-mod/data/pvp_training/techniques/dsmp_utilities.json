@@ -1,0 +1,42 @@
+{
+  "mode": "Diamond SMP",
+  "category": "Utilities",
+  "techniques": [
+    {
+      "id": "blocks",
+      "name": "Blöcke (Oak Planks/Logs)",
+      "type": "Utility",
+      "description": "beim Chasing hinterher blocken → gegen Web-Blockade schützen, besseres Agroen; im Trade decken: unter sich selbst blocken, damit kein Web unter dir gelegt wird (im Luftkampf anfällig).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Chasing und Deckung",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "water",
+      "name": "Wasser",
+      "type": "Utility",
+      "description": "Schwimmen-Animation = kleinere Hitbox → Treffer ausweichen, besser heilen; Wasser für Distanz/besserer Treffer (leichte Speed-Boost auch mit Depth Strider); Gegner im Wasser → Block über Wasser legen und Crits landen, weil Criten im Wasser für ihn schwer ist; Drain gegentreten: Diagonal zwei Wasser-Eimer nebeneinander platzieren → unendliche Wasserquelle (auch ohne natürlichen Wasser im Map), solange 2 Eimer da sind.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Hitbox-Reduktion und Wasserentfernung",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "pearls",
+      "name": "Pearls (nur 1 Stack)",
+      "type": "Utility",
+      "description": "nicht 'ego-aggressiv' gehen; lieber Safe-Agro (Verlust minimieren, Mindestgewinn maximieren, passiverer, um nicht tief zu gehen), Pearls/Totem sparen; Pearl statt Web-Bubbling, es sei denn zwingend (Web-Bubbling riskant: bessere Spieler nutzen Wasser, um Web schnell zu brechen und zu criten, oder du bist nicht ganz im Web).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für konservative Pearl-Nutzung",
+      "whenNotUseful": "Immerwährendes Nutzen"
+    },
+    {
+      "id": "wind_charges",
+      "name": "Wind Charges (1.21)",
+      "type": "Utility",
+      "description": "Wind-Charge-Boost (schräg nach unten/hinter werfen, während vorwärts laufen/springen → viel mehr Höhe/Distanz; Gegner schield meist oben → Schild fast gratis deaktivierbar; aber Web/Dripstone-Counter, nicht dauerhaft ins Air gehen); Wind-Charge-Repelling (Gegner direkt treffen → Vorwärts-KB weg, wie Rod bei 1.8, minimale Durability-Schäden → kombiniert mit Melee zur Dauer-Durability).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Höhe und KB-Manipulation",
+      "whenNotUseful": "Dauerhaftes Air-Gehen"
+    }
+  ]
+}

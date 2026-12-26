@@ -1,0 +1,32 @@
+{
+  "mode": "Only Sword",
+  "totalTechniques": 26,
+  "techniqueIds": [
+    "sprint_sweep",
+    "w_release_sweep",
+    "single_sweep",
+    "sweep_combo",
+    "hit_dodging",
+    "baits",
+    "turn_back",
+    "escaping_stun",
+    "double_crit",
+    "hit_select",
+    "uppercut",
+    "falling_sprint_hit",
+    "s_crits",
+    "s_hold_deflection",
+    "repositioning",
+    "jump_reset",
+    "sprint_stun",
+    "sprint_stun_combo",
+    "w_release_crit",
+    "crit_deflection",
+    "punish_crit",
+    "sweep_hit",
+    "sprint_hit",
+    "critical_hit",
+    "pick_hit",
+    "standard_hit"
+  ]
+}

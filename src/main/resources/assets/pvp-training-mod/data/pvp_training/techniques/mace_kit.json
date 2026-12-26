@@ -1,0 +1,24 @@
+{
+  "mode": "Mace",
+  "category": "Kit und Mechanik",
+  "techniques": [
+    {
+      "id": "kit",
+      "name": "Kit",
+      "type": "Kit",
+      "description": "Rüstung Prot 4 / Unbreaking 3 / Feather Falling 4 / Mending 1; Schwert Sharpness 5 / Unbreaking 3; Axt Sharpness 5 / Unbreaking 3; Elytra Unbreaking 1; Mace 1 Density 4 / Unbreaking 3 / Wind Burst 2; Mace 2 Breach 3 / Unbreaking 3; Schild Unbreaking 3 / Mending 1; 2 Golden-Apple-Stacks; 3 Pearl-Stacks; 2 Wind-Charge-Stacks; 32 XP-Bottles; 10 Splash-Potionen Strength II + Speed II; 2 Totems; 1 Leaping-Potion.",
+      "cooldownTicks": 0,
+      "whenUseful": "Als Start-Kit",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "density_breach_choice",
+      "name": "Density vs. Breach Wahl",
+      "type": "Strategy",
+      "description": "Breach Mace → kurze Fälle (unter 7 Blöcke); Density Mace → höhere Fälle (7+), weil Slam-Schaden stapelt. Playstyles: Ground Melee (Breach-Swap-Kombos, Nahkampf: stabil/sicher, weniger Burst), Hybrid (Boden + Slaams + Luft: vielseitig/unvorhersehbar, weniger spezialisiert), Aerial (Dive-Bombs, Wind-Charge-Druck, Luftdominanz: hoher Schaden vs. Camp/Defensive, riskant – verfehlter Angriff = exponiert oder Tod durch Fallschaden).",
+      "cooldownTicks": 0,
+      "whenUseful": "Je nach Fallhöhe und Situation",
+      "whenNotUseful": "Immerwährendes Nutzen"
+    }
+  ]
+}

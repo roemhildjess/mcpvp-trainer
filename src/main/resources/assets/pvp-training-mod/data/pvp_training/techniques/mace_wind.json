@@ -1,0 +1,24 @@
+{
+  "mode": "Mace",
+  "category": "Wind Burst / Wind Charges",
+  "techniques": [
+    {
+      "id": "wind_burst",
+      "name": "Wind Burst / Wind Charges",
+      "type": "Knockaway",
+      "description": "Wind Charge hebt weg und kann Momentum kippen; gegen Web/Dripstone anfällig → nicht dauerhaft ins Air gehen.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Momentum-Kippen",
+      "whenNotUseful": "Dauerhaftes Air-Gehen"
+    },
+    {
+      "id": "pearl_catching",
+      "name": "Pearl Catching",
+      "type": "Utility",
+      "description": "Pearl trifft Wind Charge (Pearl liegt auf der Wind Charge / Hitboxes treffen) → Teleport auf die Wind Charge; Pearl Bahn ist kreisförmig, Wind Charge linear → Zielen anpassen (niedriger zielen = Wind Charge stärker nach unten angleichen); vertikal leicht (wenig Mausbewegung, schnelle Rechts-Klicks), nach unten schwer (Präzision), horizontal möglich.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Pearl-Wind-Charge-Kombinationen",
+      "whenNotUseful": "Ohne Pearl oder Wind Charge"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "mode": "Diamond SMP",
+  "totalTechniques": 16,
+  "techniqueIds": [
+    "kit",
+    "learning_order",
+    "practice",
+    "passiv_offen",
+    "smart_chasing",
+    "speed_strafing",
+    "no_stun_shield_duell",
+    "stun_webs",
+    "disabling_tactics",
+    "blocks",
+    "water",
+    "pearls",
+    "wind_charges",
+    "hit_crit_web",
+    "predict_web",
+    "web_draining"
+  ]
+}

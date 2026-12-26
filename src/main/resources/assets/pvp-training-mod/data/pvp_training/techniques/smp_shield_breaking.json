@@ -1,0 +1,33 @@
+{
+  "mode": "SMP",
+  "category": "Shield Breaking",
+  "techniques": [
+    {
+      "id": "defensive_shields",
+      "name": "Defensive Shields",
+      "type": "Damage",
+      "description": "defensive Shields (aus der Distanz schielden, meiden Nahkampf); zwingen sie in eine Position, wo sie schilden MÜSSEN – z. B. Out-Crit oder Kombо-Start; sie shielden oft erst auf der 3. Kombo-Treffer (1. Treffer zurückschlagen, 2. brechen), oder wenn sie 1–2 Treffer in einem Crit-Trade unter HP sind (wollen Gap begrenzen) – z. B. pCrit-Trades, Jump-Reset-Crits oder criten, während sie gappen/mend; wenn sie gappen oder Schild in der Off-Hand zurückholen, sofort brechen; unterschiedliche Timings (nach 2 oder 4 statt 3) beobachten und anpassen.",
+      "cooldownTicks": 0,
+      "whenUseful": "Gegen defensiv spielende Gegner",
+      "whenNotUseful": "Bei aggressivem Gegner"
+    },
+    {
+      "id": "aggressive_shields",
+      "name": "Aggressive Shields",
+      "type": "Damage",
+      "description": "auf den Moment warten, wo sie während ihres Drucks schilden (weil sie denken, du könntest Druck abbrechen) → dann mit Axt statt Schwert Schild abschalten; Schild-Break während Druck rettet einen verlorenen Trade (Druck abbrechen + Gegner unter Druck setzen; z. B. nach Out-Crit eher sprint-en weg als zwischen Schild schlagen); Situationen: unterlegen, kein Schild, kombiniert, oder Pearl-Block (Pearl trifft Körper statt Flucht).",
+      "cooldownTicks": 0,
+      "whenUseful": "Gegen aggressiv spielende Gegner",
+      "whenNotUseful": "Bei defensivem Gegner"
+    },
+    {
+      "id": "shield_dancing",
+      "name": "Shield Dancing",
+      "type": "Utility",
+      "description": "Nahkampf-Stalemate, oft bei niedriger HP, kann Runde kosten. Nur unter 4 Herzen annehmen (oder wenn zwingend, sonst Drop). Am Start durch Schild treffen, typischerweise über Bait; danach Stuns meiden und auf Auto-Hit fokussieren; entweder stallen (ob er disengagiert → heilen/recover) oder Backstabs/Anderes riskant einsetzen (kann Runde kosten).",
+      "cooldownTicks": 0,
+      "whenUseful": "Bei niedriger HP",
+      "whenNotUseful": "Bei voller HP"
+    }
+  ]
+}

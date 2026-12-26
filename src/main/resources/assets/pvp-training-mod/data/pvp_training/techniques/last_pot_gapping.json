@@ -1,0 +1,42 @@
+{
+  "mode": "Netherite Pot",
+  "category": "Gapping",
+  "techniques": [
+    {
+      "id": "gapping",
+      "name": "Warum gapen",
+      "type": "Utility",
+      "description": "jeder Sekunde zählt; falsches Timing (besonders im Combo) = heilung weg und evtl. Tod vor Recovery; richtiges Timing in niedrig-druckfenstern = großer Vorteil.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Gap-Timing",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "perfect_gap",
+      "name": "Perfect Gap",
+      "type": "Utility",
+      "description": "essen ohne Schaden während der Animation → über Blocks/Terrain Sichtlinie brechen, Momentum nutzen (z. B. wenn er gestunnt ist), timing, wenn er in der Luft ist oder verfehlt.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für sauberes Ess-Gap",
+      "whenNotUseful": "Bei niedrigem HP"
+    },
+    {
+      "id": "counter_gap_momentum_gap",
+      "name": "Counter Gapping / Momentum Gap (Debut Deivi_17)",
+      "type": "Utility",
+      "description": "Combo unterbrechen (meist W-Tap), kurz S halten zum Ausweichen, im Reset-Fenster schnell gapen, dann re-aggressiv oder passiv – je nach Situation.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Gap im Combo-Fenster",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "high_ping_gap",
+      "name": "Hohe Ping (200 ms+)",
+      "type": "Utility",
+      "description": "früher gapen als 'sicher' wirkt, Ess-Taste etwas früher loslassen (Server verarbeitet schneller); Fenster, in dem man mid-combo gapen kann, was bei niedrigem Ping fast unmöglich ist (populärisiert von Rural).",
+      "cooldownTicks": 0,
+      "whenUseful": "Bei hohem Ping",
+      "whenNotUseful": "Bei niedrigem Ping"
+    }
+  ]
+}

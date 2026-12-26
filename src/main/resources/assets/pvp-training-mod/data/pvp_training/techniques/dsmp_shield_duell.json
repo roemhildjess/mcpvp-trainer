@@ -1,0 +1,33 @@
+{
+  "mode": "Diamond SMP",
+  "category": "Schild-Duell in 1.21 ('no-stun' nach Schild-Block)",
+  "techniques": [
+    {
+      "id": "no_stun_shield_duell",
+      "name": "Nur mit Schild agroen",
+      "type": "Stun",
+      "description": "Nur mit Schild agroen: 1.21-Schild hat nach Deaktivierung eine kurze Immunität → Aufrossen/Pressen mit deaktiviertem Schild meist Verlust (auch wenn Schild gebrochen, hast du oft schon viele Crits/hits genommen). Also passiv-defensiv spielen und auf den Schild warten, mit Web-Baits und 3-Block-Hits, nicht in Situationen ohne Schild geraten.",
+      "cooldownTicks": 0,
+      "whenUseful": "Gegen schieldende Gegner",
+      "whenNotUseful": "Bei schwerer Situation"
+    },
+    {
+      "id": "stun_webs",
+      "name": "Stun-Webs",
+      "type": "Stun",
+      "description": "nach Deaktivierung verbleibt Momentum (Sprung nach Block/frühere Aufwärts-KB) → er bleibt in der Luft → webbar; besonders vs. aggressive/crit-lastige Spieler; alternativ Predict-Web in die vorhersehbare Flugrichtung nach Disable.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Stun-Webs",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "disabling_tactics",
+      "name": "Disabling-Taktik",
+      "type": "Stun",
+      "description": "In Kits mit Schild und niedrigem Schaden kann man riskant zuerst deaktivieren, um ein gutes Agro zu bekommen; riskant, wenn er defensiv nach Deaktivierung spielt oder leicht disengagiert; richtig gemacht → Exchange gewinnen oder gutes Agro am Dealstart.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für gutes Agro",
+      "whenNotUseful": "Bei defensiv spielendem Gegner"
+    }
+  ]
+}

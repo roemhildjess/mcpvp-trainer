@@ -1,0 +1,24 @@
+{
+  "mode": "Spear Mace",
+  "category": "Defensive / Disengage",
+  "techniques": [
+    {
+      "id": "pick_hit_select",
+      "name": "Pick/Hit-Select im Distanzwechsel",
+      "type": "Utility",
+      "description": "Speer-Wurf verfehlen/verzögern und mit Mace-Krit/Hit-Select bestrafen; gegen Wurf-Aggressor mit Hit-Select (erster Treffer zurück).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Bestrafung",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "disengage_after_throw",
+      "name": "Flucht/Disengage nach Speer-Wurf",
+      "type": "Escape",
+      "description": "nach dem Wurf kurz weg (S-Tap/Turn), weil die Rüstung/Cooldown danach anfällig; gegen nachjagende Gegner mit Pearl/Mobility je nach Kit.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Disengage",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

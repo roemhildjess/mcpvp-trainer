@@ -1,0 +1,24 @@
+{
+  "mode": "Only Axe",
+  "totalTechniques": 18,
+  "techniqueIds": [
+    "backstab",
+    "swaeshie",
+    "momentum_backstab",
+    "sham",
+    "axe_crit",
+    "sword_crit",
+    "crossbow_shot",
+    "bow_shot",
+    "stun_damage",
+    "target_distance",
+    "autohit",
+    "key_points",
+    "stun",
+    "momentum_break",
+    "instant_shielding",
+    "niiners_hook",
+    "fake_out_bait",
+    "punish_crit_ax"
+  ]
+}

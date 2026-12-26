@@ -1,0 +1,24 @@
+{
+  "mode": "UHC",
+  "category": "Utilities: Webbing, Lava, Draining, Water",
+  "techniques": [
+    {
+      "id": "webbing",
+      "name": "Webbing",
+      "type": "Stun",
+      "description": "wichtig für Agro und Überleben, aber nicht übertreiben (zu früh keine Webs übrig = Bestrafung). Gegner 'geht durch' Webs fast ausschließlich wegen Ping → Gegner nicht ohne Treffer weben; gegen hohes Ping vorher treffen oder Web früher platzieren.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Agro und Kontrolle",
+      "whenNotUseful": "Übermäßiges Platzieren"
+    },
+    {
+      "id": "stun_webbing",
+      "name": "Stun Webbing",
+      "type": "Stun",
+      "description": "Stun (Doppelklick beim Schild-Block) + sofort Web unter ihn → fast garantiert im Web, weitgehend ping-unabhängig; guter Start des Duells.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Web-Start",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

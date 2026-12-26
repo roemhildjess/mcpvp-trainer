@@ -1,0 +1,33 @@
+{
+  "mode": "Diamond Pot",
+  "category": "Allgemeines (gilt für viele Mods, hier konkret)",
+  "techniques": [
+    {
+      "id": "hit_types",
+      "name": "Hit-Typen",
+      "type": "Basics",
+      "description": "Hit-Typen (ab >90 % Cooldown): Crit (+50 % Schaden; Luft/steil fallend, nicht im Wasser, nicht auf Kletterhilfen, nicht blind, nicht im Sitz; Sprint nur mit Sprint Desync), Sprint Hit (zusätzliche KB-Ebene; >90 % Cooldown beim ersten Treffer nach Sprinten), Sweep Hit (vernachlässigbarer AoE; >90 % Cooldown am Boden mit Schwert, Sprint nur mit Sprint Desync), Weak Hit (vernachlässigbarer Schaden; ≤90 % Cooldown), Regular Hit (normaler Schaden; >90 % Cooldown ohne Waffe oder beisteigender Luft, Sprint nur mit Sprint Desync). Comboing = aufeinanderfolgende Sprint-Hits, ohne dass der Gegner zurückschlägt. Crit Chaining = aufeinanderfolgende Crits.",
+      "cooldownTicks": 0,
+      "whenUseful": "Grundlegende Klassifizierung",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "sprint_desync",
+      "name": "Sprint Desync",
+      "type": "Mechanic",
+      "description": "Server sagt nach erfolgreichem Sprint-Hit 'stop sprinten'; mit Toggle-Sprint / gehaltener Sprungtaste sagt der Client das nicht → Crits und Sweeps sind beim Sprinten möglich.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Crits und Sweeps beim Sprinten",
+      "whenNotUseful": "Wenn konsequentes Sprinten gewünscht ist"
+    },
+    {
+      "id": "reach",
+      "name": "Reach",
+      "type": "Mechanic",
+      "description": "maximal 3 Blöcke, von den Augen bis zur Hitbox → möglichst gerade schauen = mehr Reach.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für maximale Reichweite",
+      "whenNotUseful": "Wenn reduzierte Reichweite gewünscht ist"
+    }
+  ]
+}

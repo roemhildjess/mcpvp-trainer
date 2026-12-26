@@ -1,0 +1,15 @@
+{
+  "mode": "Spear Mace",
+  "totalTechniques": 9,
+  "techniqueIds": [
+    "spear_mace_finish",
+    "distance_switch",
+    "stun_kb_setup",
+    "pick_hit_select",
+    "disengage_after_throw",
+    "wind_elytra_combo",
+    "aim_timing",
+    "spear_throw",
+    "spear_cooldown"
+  ]
+}

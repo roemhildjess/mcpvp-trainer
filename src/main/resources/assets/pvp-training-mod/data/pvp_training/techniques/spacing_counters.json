@@ -1,0 +1,50 @@
+{
+  "mode": "Only Sword",
+  "category": "Core- und Intermediate-Techniken",
+  "techniques": [
+    {
+      "id": "s_crits",
+      "name": "S-Crits",
+      "type": "Spacing",
+      "description": "nach einem Crit bei bestimmtem Timing S tippen/halten, um Distanz für 'kann mich nicht zurückschlagen' zu bekommen; als Hit-Advantage, Combo-Setup oder Flucht; gut vs. fallender Gegner, schlecht vs. Boden-Gegner (kann wieder springen und dich criten); wird durch Double Crits gegen NoKb-Krit ausgespielt.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Als Hit-Advantage oder Combo-Setup",
+      "whenNotUseful": "Vs. Boden-Gegner die criten können",
+      "typicalCounters": "Double Crits gegen NoKb-Krit"
+    },
+    {
+      "id": "s_hold_deflection",
+      "name": "S-Hold Deflection",
+      "type": "Stun",
+      "description": "gegen mittellange/langreichweitige NoKb-Krits: S tippen (lang) oder halten (mittel) direkt nach Crit Deflection, für mehr Distanz; kombinierbar mit Repositioning; nur defensiv, Gegner muss zu dir kommen; schlecht vs. kurze NoKb / Falling Sprinthit.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Vs. mittellange/langreichweitige NoKb-Krits",
+      "whenNotUseful": "Vs. kurze NoKb / Falling Sprinthit",
+      "typicalCounters": "S-Hold aus kurzer Distanz"
+    },
+    {
+      "id": "repositioning",
+      "name": "Repositioning",
+      "type": "Spacing",
+      "description": "Position auf optimale Distanz für einen Stun-Schlag ändern, meist über S (S-Hold/S-Tap), auch A/D möglich; kombinierbar (z. B. S-Crit → Repositioning für Stun); gut vs. NoKb-Krit, schlecht vs. Sprinthits und anderes als NoKb.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Für optimale Stun-Distanz",
+      "whenNotUseful": "Vs. Sprinthits und anderes als NoKb",
+      "typicalCounters": "Sprinthits"
+    },
+    {
+      "id": "jump_reset",
+      "name": "Jump Reset",
+      "type": "NoKb",
+      "description": "sprintend nach vorne springen, genau als du getroffen wirst → dein Knockback stark reduziert; nur mit Vorhersage, gut vs. Sprinthits (außer perfekten Stun-Hits) und manchmal Crits, schlecht vs. verzögerte Treffer und perfekte Stun-Hits; auf ersten Schlag gegen Ground-Sprint-Hits oft gut.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Um Knockback zu reduzieren bei Sprinthits/Crits",
+      "whenNotUseful": "Vs. verzögerte Treffer und perfekte Stun-Hits",
+      "typicalCounters": "Verzögerte Treffer, Perfekte Stun-Hits"
+    }
+  ]
+}

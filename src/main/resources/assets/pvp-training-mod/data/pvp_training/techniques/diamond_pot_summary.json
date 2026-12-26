@@ -1,0 +1,16 @@
+{
+  "mode": "Diamond Pot",
+  "totalTechniques": 10,
+  "techniqueIds": [
+    "inventory_management",
+    "pot_management",
+    "eating",
+    "hit_types",
+    "sprint_desync",
+    "reach",
+    "kit",
+    "healing_potions",
+    "custom_hotkeys",
+    "re_potting"
+  ]
+}

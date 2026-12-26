@@ -1,0 +1,15 @@
+{
+  "mode": "Mace",
+  "totalTechniques": 9,
+  "techniqueIds": [
+    "shield_piercing",
+    "damage_carry",
+    "kit",
+    "density_breach_choice",
+    "stun_slam",
+    "attribute_swapping",
+    "xp_bottles",
+    "wind_burst",
+    "pearl_catching"
+  ]
+}

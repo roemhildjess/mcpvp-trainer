@@ -1,0 +1,33 @@
+{
+  "mode": "Aim Training",
+  "category": "Auswertung",
+  "techniques": [
+    {
+      "id": "evaluation",
+      "name": "Auswertung",
+      "type": "Training",
+      "description": "Trefferquote, Reaktionszeit, Durchschnitt, Serie, Schwierigkeitsgrad (Zielgeschwindigkeit, -anzahl, -Hintergrund).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Evaluation",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "bot_or_virtual_targets",
+      "name": "Bot als Ziel / virtuelle Ziele",
+      "type": "Training",
+      "description": "Bot als Ziel (Bewegung/Angriff) oder virtuelle Ziele.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Bot-Training",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "cooldown_reset",
+      "name": "Cooldown/Reset zwischen Durchgängen",
+      "type": "Training",
+      "description": "Cooldown/Reset zwischen Durchgängen, Sichtbares Fortschrittspanel.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Durchgänge",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

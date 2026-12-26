@@ -1,0 +1,50 @@
+{
+  "mode": "Only Sword",
+  "category": "Core- und Intermediate-Techniken",
+  "techniques": [
+    {
+      "id": "double_crit",
+      "name": "Double Crit",
+      "type": "Damage",
+      "description": "nach eingehendem NoKb-Krit: Punish Crit und sofort wieder springen für Standard Crit; funktioniert nur, wenn der Gegner Punish/NoKb geht; riskant als erster Schlag.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Wenn Gegner Punish/NoKb geht",
+      "whenNotUseful": "Als erster Schlag riskant",
+      "typicalCounters": "Gegner geht nicht Punish/NoKb"
+    },
+    {
+      "id": "hit_select",
+      "name": "Hit Select",
+      "type": "Stun",
+      "description": "Gegner schlagen lassen, sofort zurückschlagen; reduziert Rest-Knockback um 40%; bei langer Reichweite am besten, bei sehr kurzer Reichweite verzögern für Distanz; als erster Schlag riskant.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Für Stun/NoKb Kontrolle",
+      "whenNotUseful": "Bei sehr kurzer Reichweite ohne Verzögerung",
+      "typicalCounters": "Verzögerung bei kurzer Reichweite"
+    },
+    {
+      "id": "uppercut",
+      "name": "Uppercut",
+      "type": "Stun",
+      "description": "während des Vorwärtsspringen schlagen; schließt Distanz schnell, als Combo-Extension; Uppercut-Ketten (W-/S-Tap-Uppercuts, straightline/strafe) – bestmöglicher Stun bei korrekter Ausführung; schlecht bei sehr engem Abstand.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Für Combo-Extension und Distanzschließung",
+      "whenNotUseful": "Bei sehr engem Abstand",
+      "typicalCounters": "Enger Abstand"
+    },
+    {
+      "id": "falling_sprint_hit",
+      "name": "Falling Sprint-Hit",
+      "type": "Knockaway",
+      "description": "Sprinthit während des Falls; verunsichert den Gegner (er denkt, es sei ein Crit), gut nach NoKb-Krit, als Combo-Extension, gegen S-Halter und gegen Crit-Trades; schlecht vs. W-Halter aus neutraler Position.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Nach NoKb-Krit oder als Combo-Extension",
+      "whenNotUseful": "Vs. W-Halter aus neutraler Position",
+      "typicalCounters": "W-Halter neutral"
+    }
+  ]
+}

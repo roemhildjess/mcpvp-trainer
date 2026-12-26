@@ -1,0 +1,51 @@
+{
+  "mode": "Crystal",
+  "category": "Kit-Regeln und Kategorien",
+  "techniques": [
+    {
+      "id": "lt3_test",
+      "name": "LT3-Test (Crystal)",
+      "type": "Rule",
+      "description": "14 Totems; keine Weakness-Pfeile; keine Shulker Boxes; kein Elytra; Ender Chest nur als Obsidian-Quelle (kein Item-Storage).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für LT3-Test",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "ht3_test",
+      "name": "HT3+-Test (Shulker)",
+      "type": "Rule",
+      "description": "8 Totems; Shulker dürfen Potions, Crystals, Obsidian, Pearls und XP-Bottles enthalten; Zähl-Limits je nach Server möglich; Ender Chests erlaubt (alles speicherbar) unter EC-/Shulker-Regeln.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für HT3+-Test",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "forbidden_items",
+      "name": "Verboten in jedem Kit",
+      "type": "Rule",
+      "description": "Milch, Mace, Enchanted Golden Apples, Turtle-Master-Potionen, Schaufeln.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Regelprüfung",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "kit_types",
+      "name": "Kit-Typen",
+      "type": "Rule",
+      "description": "Evaluation Kit (z. B. 14 Totems, keine Weakness-Pfeile, keine Shulker) und Drain Kit (z. B. 8 Totems, 1 Shulker XP-Bottles, 1 Shulker Pearls, Shulker darf Potions/Crystals/Obsidian speichern) – alle Items in 1.20+ Vanilla Survival beschaffbar.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Kit-Auswahl",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "practice",
+      "name": "Praxis",
+      "type": "Rule",
+      "description": "Practice-Bots oder Rekit-Matches (Rekit mitten im Fight) für Mechanik (Toteming, Crystalling, Anchors) ohne Ressourcenstress; auf Schwaches üben (kristall-Timing, Anchors), High-Skill-Ceiling-Playstyles lernen (safe popping, aggro drain).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Mechanik-Training",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

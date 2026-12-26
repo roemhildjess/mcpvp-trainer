@@ -1,0 +1,33 @@
+{
+  "mode": "SMP",
+  "category": "Mending (zwei Stufen + Sonderfälle)",
+  "techniques": [
+    {
+      "id": "first_mend",
+      "name": "Erstes Mend",
+      "type": "Utility",
+      "description": "alle Teile auf ca. 400 Durability (Helm max 407); Helm nicht abnehmen; Schild in Off-Hand nicht beim Mend; Flaschen gerade nach unten werfen, sonst bündeln sie sich in einen Orb und all Durability geht auf ein Teil. Start, wenn Helm ca. 60 ist; alle Flaschen werfen, bis ein Teil ~400 erreicht → dieses Teil abnehmen, damit die anderen weiter healen → am schnellsten/safest. Totem in Off-Hand, F5/Perspective für Gegnerposition nutzen; zweite Flaschen-Stack sind egal.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für schnelles Menden",
+      "whenNotUseful": "Bei niedriger Durability"
+    },
+    {
+      "id": "second_mend",
+      "name": "Zweites Mend",
+      "type": "Utility",
+      "description": "schwieriger, oft nicht alle Teile auf 400; Schild nicht in Off-Hand, auch wenn Totem gepoppt hat; Ziel realistisch schätzen (z. B. bei 120 auf allen → Ziel ~300; 15 Flaschen übrig → Ziel 320, Rest bis Endgame macht für Unbreaking-RNG aus).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für weiteres Menden",
+      "whenNotUseful": "Bei zu niedriger Durability"
+    },
+    {
+      "id": "early_armor_breaking",
+      "name": "Early Armor Breaking",
+      "type": "Utility",
+      "description": "Rüstung auf die nächstniedrigere Max-Hürde mendeln (z. B. Helm kaputt → Rest auf 480, da Boots dort max).",
+      "cooldownTicks": 0,
+      "whenUseful": "Bei niedriger Durability",
+      "whenNotUseful": "Bei voller Durability"
+    }
+  ]
+}

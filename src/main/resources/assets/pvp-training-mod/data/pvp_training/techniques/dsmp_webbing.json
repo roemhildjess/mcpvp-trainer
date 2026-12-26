@@ -1,0 +1,33 @@
+{
+  "mode": "Diamond SMP",
+  "category": "Webbing (fundamental für DSMP)",
+  "techniques": [
+    {
+      "id": "hit_crit_web",
+      "name": "Hit/Crit Web",
+      "type": "Stun",
+      "description": "KB des Gegners (nach oben/even rückwärts) in ein vorgelegtes Web lenken; wirksamer, wenn Web schon hinter ihm liegt (weniger Ressourcenverschwendung). Beispiele: Stun/Crit Web, Hitting into Webs.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Web-Ketten",
+      "whenNotUseful": "Immerwährendes Nutzen"
+    },
+    {
+      "id": "predict_web",
+      "name": "Predict Web",
+      "type": "Stun",
+      "description": "Web in die Richtung legen, in die er läuft – besonders wirksam, wenn er mit Crit am Dealstart springt.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Predict-Webs",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "web_draining",
+      "name": "Web Draining",
+      "type": "Stun",
+      "description": "zweites Web über ein Web legen, in dem der Gegner steht → wirkt wie Drain-Bucket und löscht das Wasser, das er zum Entkommen nutzen wollte; Timing kritisch; er kann Wasser woanders legen oder pearl-out.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Web-Drain",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

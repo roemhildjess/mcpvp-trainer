@@ -1,0 +1,51 @@
+{
+  "mode": "Netherite Pot",
+  "category": "Melee / Movement (NethPot)",
+  "techniques": [
+    {
+      "id": "strafing",
+      "name": "Strafing",
+      "type": "Movement",
+      "description": "Circle-Strafe, S-Tap-Strafen wie W+A/W+D → unvorhersehbare Bewegung, bricht Ziel, öffnet Combo-Chancen.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für unvorhersehbare Bewegung",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "s_tapping",
+      "name": "S-Tapping",
+      "type": "Movement",
+      "description": "S tippen → Sprint resetten, Crit-Chain brechen, schnellen sauberen Treffer landen; essziell für Combo-Resets und Gegenschläge.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Combo-Reset",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "baiting_last_pot",
+      "name": "Baiting",
+      "type": "Utility",
+      "description": "Fake-Agro, um Gegner-Aktionen zu provozieren, dann zurückweichen und Fehler bestrafen; gut, um Momentum zu resetten oder Totem-Nutzung zu provozieren.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Hit-Advantage",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "backstabbing_last_pot",
+      "name": "Backstabbing",
+      "type": "Damage",
+      "description": "Angriff timing, wenn Gegner isst; kurz vor Fertigstellung hinter ihm treffen → überrascht, evtl. Totem erzwingen oder Pots zwingen.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Überraschung",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "gapping_combinations",
+      "name": "Gapping-Kombinationen",
+      "type": "Utility",
+      "description": "Pot-Timing mit Jump-Crits/Rod-Wechseln kombinieren, um unvorhersehbar zu bleiben; Terrain/KB/Fake-Movement für sichere Gap-Fenster.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für unvorhersehbares Gap",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "mode": "Netherite Pot",
+  "category": "Mending (Durability)",
+  "techniques": [
+    {
+      "id": "mending",
+      "name": "Mending",
+      "type": "Utility",
+      "description": "in langen/kompetitiven Duellen entscheidend; zu niedrige Durability ohne Plan = Break-Combos oder Mend-Aggro (Gegner presset, während du mendest).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Menden",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "first_mend_last_pot",
+      "name": "Erstes Mend (Ziele, alle Teile gleich priorisieren)",
+      "type": "Utility",
+      "description": "z. B. (400, 410, 410, 400), (400, 400, 400, 400) oder (400, 420, 420, 420) für Helm/Chest/Legs/Boots – Helm (meist schnellstes Bruchteil) zuerst fixen, andere balanciert.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für erste Mending",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "second_mend_last_pot",
+      "name": "Zweites Mend",
+      "type": "Utility",
+      "description": "ideal, alle Teile vor dem Fixen auf gleiche Durability zu bringen (ausgewogene XP-Verteilung, kein Teil 'schluckt' Reparatur).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für zweites Menden",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "mending_tips",
+      "name": "Tipps",
+      "type": "Utility",
+      "description": "ab unter 40 Durability starten (nicht bis zum letzten Moment – sonst Mend-Aggro); aus sicherer Distanz oder nach kurzem Trade, in dem er zurückgeht, mendend.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für sicheres Menden",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

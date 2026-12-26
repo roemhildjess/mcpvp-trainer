@@ -1,0 +1,15 @@
+{
+  "mode": "Crystal",
+  "category": "Chaining (Kristall + Anchor)",
+  "techniques": [
+    {
+      "id": "chaining",
+      "name": "Chaining",
+      "type": "Stun",
+      "description": "Kristall oder Anchor hintereinander ohne Pause landen; meist in Hole-Fights, auch auf flachem Boden. Ziel: Druck aufrechterhalten, damit er nicht heilen/reagieren kann; funktioniert am besten mit schnellem, konsistenter Timing; mit Double-Taps und Fire-Tick-Abuse kombinieren, um Flucht zu erschweren.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Druckaufrechterhaltung",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

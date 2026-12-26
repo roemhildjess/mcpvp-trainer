@@ -1,0 +1,18 @@
+{
+  "mode": "Only Axe",
+  "totalTechniques": 18,
+  "categories": {
+    "Kit und Schadenswerte": 5,
+    "Bewegung und Spacing": 3,
+    "Hinterhänd-Techniken (Backstabs)": 4,
+    "Schild-/Stun-/Disengage-Techniken": 3,
+    "Spacing-/Bewegungs- und Bait-Techniken": 3
+  },
+  "techniqueIds": [
+    "axe_crit", "sword_crit", "crossbow_shot", "bow_shot", "stun_damage",
+    "target_distance", "autohit", "key_points",
+    "backstab", "swaeshie", "momentum_backstab", "sham",
+    "stun", "momentum_break", "instant_shielding",
+    "niiners_hook", "fake_out_bait", "punish_crit_ax"
+  ]
+}

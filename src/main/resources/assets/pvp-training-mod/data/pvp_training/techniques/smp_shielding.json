@@ -1,0 +1,33 @@
+{
+  "mode": "SMP",
+  "category": "Shielding",
+  "techniques": [
+    {
+      "id": "shielding_timing",
+      "name": "Timing",
+      "type": "Utility",
+      "description": "Basis ca. 250 ms + Ping für Schild-Auf (50 Ping ≈ 300 ms). Nutzung: Schild immer in der Off-Hand; nur entfernen für Totem-Pop oder Mending; Schild kann durch Axt deaktiviert werden; vor Pearl/Gap/Pot nicht schon Schild halten.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Schild-Timing",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "shield_bait",
+      "name": "Shield Bait",
+      "type": "Utility",
+      "description": "nur so lange schilden wie die Delay-Phase (bei 50 Ping < 300 ms), damit Gegner den Schild nicht abschalten kann.",
+      "cooldownTicks": 0,
+      "whenUseful": "Gegen niedriges Ping",
+      "whenNotUseful": "Bei hohem Ping"
+    },
+    {
+      "id": "shield_sacrificing",
+      "name": "Shield Sacrificing",
+      "type": "Utility",
+      "description": "Sobald Schild bricht sofort sprinten/schlagen (gut gegen hohes Ping); auch direkt nach eigenem Shield-Break, damit Gegner nicht dasselbe kann.",
+      "cooldownTicks": 0,
+      "whenUseful": "Gegen hohes Ping",
+      "whenNotUseful": "Bei niedrigem Ping"
+    }
+  ]
+}

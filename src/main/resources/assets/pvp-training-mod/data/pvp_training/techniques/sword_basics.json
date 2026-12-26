@@ -1,0 +1,63 @@
+{
+  "mode": "Only Sword",
+  "category": "Basics / Hit Types",
+  "techniques": [
+    {
+      "id": "sweep_hit",
+      "name": "Sweep Hit",
+      "type": "Damage",
+      "description": "85-100% geladener Crosshair, normal schlagen, Sprint-Hit vorher abbrechen (sonst wird er zum Sprint-Hit). Schadet alle im Reichweitenbereich.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "maxRangeBlocks": 3,
+      "whenUseful": "Wenn alle Gegner im Bereich getroffen werden sollen",
+      "whenNotUseful": "Wenn nur ein einzelner Gegner getroffen werden soll",
+      "typicalCounters": "Crouch verkleinert Hitbox, Sprint-Hit hat Vorrang"
+    },
+    {
+      "id": "sprint_hit",
+      "name": "Sprint Hit",
+      "type": "Knockaway",
+      "description": "85-100% geladen, beim Sprinten schlagen → mehr Knockback.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Um Gegner wegzustoßen und Abstand zu gewinnen",
+      "whenNotUseful": "In engen Arena-Kämpfen wo Raum fehlt",
+      "typicalCounters": "Crouch verkleinert Hitbox, Sprint-Hit hat Vorrang"
+    },
+    {
+      "id": "critical_hit",
+      "name": "Critical Hit",
+      "type": "Damage",
+      "description": "85-100% geladen, während des Falls schlagen → mehr Schaden, Partikel.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Für maximalen Schaden gegen Gegner in Luftposition",
+      "whenNotUseful": "Wenn Gegner am Boden ist",
+      "typicalCounters": "Pick Hit zum Stoppen von Knockback"
+    },
+    {
+      "id": "pick_hit",
+      "name": "Pick Hit",
+      "type": "Utility",
+      "description": "0-85% geladen → weniger Schaden/Knockback, aber günstig, um Knockback zu stoppen.",
+      "cooldownTicks": 20,
+      "minChargePercent": 0,
+      "maxChargePercent": 85,
+      "whenUseful": "Um eigenen Knockback zu stoppen oder Gegner-KB abzufangen",
+      "whenNotUseful": "Für maximalen Schaden",
+      "typicalCounters": "Standard Hit ist effektiver"
+    },
+    {
+      "id": "standard_hit",
+      "name": "Standard Hit",
+      "type": "Damage",
+      "description": "85-100% geladen, springen ohne Sprint → im Kampf meist unnütz.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Eigentlich nie im Kampf",
+      "whenNotUseful": "Immer, wenn man schlagen will",
+      "typicalCounters": "Jede andere Technik ist effektiver"
+    }
+  ]
+}

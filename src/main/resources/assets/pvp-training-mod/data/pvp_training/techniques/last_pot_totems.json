@@ -1,0 +1,24 @@
+{
+  "mode": "Netherite Pot",
+  "category": "Totems (Agro-Timing)",
+  "techniques": [
+    {
+      "id": "totem_agro_timing",
+      "name": "Totem-Agro-Timing",
+      "type": "Utility",
+      "description": "Nur aggressiv aggroen, wenn du klaren HP- und Saturation-Vorsprung hast (sonst verlierst du den Trade). Nicht spammen: mehrere Totems in kurzer Zeit verschwenden → Panik-Move und verwundbar.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für aggressives Agro",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "totem_phases",
+      "name": "Phasen",
+      "type": "Utility",
+      "description": "Early/Mid/Late; pro Phase ein Totem reservieren, besonders für Clutch im Endgame (Fights intensiver). Reckless-Totems = geteilt-heilt/geteilt-getroffen, besonders wenn der Gegner aggressive Fehler bestrafen kann.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für überlebenssichere Phase",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "mode": "Diamond Pot",
+  "category": "Game Sense",
+  "techniques": [
+    {
+      "id": "inventory_management",
+      "name": "Inventar-Management",
+      "type": "Utility",
+      "description": "Pot-Layout so anlegen, dass unter Druck schnell zugreifbar ist.",
+      "cooldownTicks": 0,
+      "whenUseful": "Unter Druck schnell auf Pots zugreifen",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "pot_management",
+      "name": "Pot-Management",
+      "type": "Utility",
+      "description": "Refill in kleinen Batches (3-4 Pots auf einmal) statt alles auf einmal, um Downtime zu minimieren; Poten auf Distanz halten, damit der Gegner nicht auf die Pots kann (Abstand schaffen, weg schieben, zurücktreten; wenn nicht: Überleben priorisieren); sparsam mit Pots umgehen und so früh essen, um Regen auszunutzen; Buff vor dem Gegner neu aufbauen und den Unterschied zum Druck nutzen.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für nachhaltiges Pot-Management",
+      "whenNotUseful": "Immerwährendes Nutzen"
+    },
+    {
+      "id": "eating",
+      "name": "Essen",
+      "type": "Utility",
+      "description": "nur bei ausreichender Distanz essen (keine kostenlosen Schäden); bei 4 Hungerbarten übrig und Zeit: vorher herumlaufen, um eine halbe Bar zu verlieren -> zweimal essen und volle Saturation erreichen.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Saturation und HP-Regeneration",
+      "whenNotUseful": "Bei wenig Distanz"
+    }
+  ]
+}

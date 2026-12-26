@@ -1,0 +1,22 @@
+{
+    "schemaVersion": 1,
+    "id": "pvp-training-mod",
+    "version": "${version}",
+    "name": "PvP Training Mod",
+    "description": "Minecraft Fabric mod for PvP training: 11 modes, technique database, bot training, stats.",
+    "authors": ["Example"],
+    "contact": {},
+    "license": "MIT",
+    "icon": "assets/pvp-training-mod/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": ["com.example.pvpmod.PvpMod"],
+        "client": ["com.example.pvpmod.client.PvpClientMod"]
+    },
+    "depends": {
+        "fabricloader": ">=0.16.0",
+        "minecraft": ">=1.26.0",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}

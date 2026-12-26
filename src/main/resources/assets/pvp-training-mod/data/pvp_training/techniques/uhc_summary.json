@@ -1,0 +1,18 @@
+{
+  "mode": "UHC",
+  "totalTechniques": 12,
+  "techniqueIds": [
+    "bowing",
+    "chip_damage",
+    "normal_cooldown_trick",
+    "extra_damage_cooldown_trick",
+    "natural_regeneration_off",
+    "map_regeneration_on",
+    "crafting_not_allowed",
+    "aggro",
+    "shielding",
+    "gap_timing",
+    "webbing",
+    "stun_webbing"
+  ]
+}

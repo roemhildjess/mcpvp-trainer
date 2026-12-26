@@ -1,0 +1,58 @@
+{
+  "mode": "Only Axe",
+  "category": "Kit und Schadenswerte",
+  "techniques": [
+    {
+      "id": "axe_crit",
+      "name": "Diamant-Axt-Crit",
+      "type": "Damage",
+      "description": "voll geladen 2,25 HP; 93–98 % (18–19 Ticks) 1,9–2,15 HP.",
+      "cooldownTicks": 20,
+      "minChargePercent": 93,
+      "whenUseful": "Für maximalen Axt-Schaden",
+      "whenNotUseful": "Wenn Schwert-Schaden bevorzugt wird",
+      "typicalCounters": "Schild blocken"
+    },
+    {
+      "id": "sword_crit",
+      "name": "Diamantschwert-Crit",
+      "type": "Damage",
+      "description": "voll geladen 1,6 HP; 92 % (11 Ticks) 1,35 HP.",
+      "cooldownTicks": 20,
+      "minChargePercent": 92,
+      "whenUseful": "Für Schwert-Schaden bei voller Ladung",
+      "whenNotUseful": "Wenn Axt-Schaden bevorzugt wird",
+      "typicalCounters": "Schild blocken"
+    },
+    {
+      "id": "crossbow_shot",
+      "name": "Crossbow-Schuss",
+      "type": "Damage",
+      "description": "Pfeilschaden zufällig 0,95–1,7 HP (Mittelwert ~1,35); Bewegung/Momentum beeinflusst den Pfeilschaden nicht.",
+      "cooldownTicks": 20,
+      "minChargePercent": 0,
+      "whenUseful": "Für Range-Schaden",
+      "whenNotUseful": "In nächster Nähe meiden"
+    },
+    {
+      "id": "bow_shot",
+      "name": "Bow-Schuss",
+      "type": "Damage",
+      "description": "zufällig 0,8–1,5 HP; nicht-voll geladene Schüsse konstant pro Ladestufe: Frame 1 = 0,1 / Frame 2 = 0,2 / Frame 3 = 0,35 / Frame 4 = 0,5 / Frame 5 = 0,6 HP.",
+      "cooldownTicks": 20,
+      "minChargePercent": 0,
+      "whenUseful": "Für Range-Schaden mit Kontrolle",
+      "whenNotUseful": "Bei niedrigem Ping unsicher"
+    },
+    {
+      "id": "stun_damage",
+      "name": "Stun-Schaden",
+      "type": "Utility",
+      "description": "0,2 HP; mit 'Cooldown Trick' richtet er sich nach der zuerst gehaltenen Waffe (Sword↔Axe = 0,15 bzw. 0,2 HP, sonst 0).",
+      "cooldownTicks": 20,
+      "minChargePercent": 0,
+      "whenUseful": "Für Stun-Trigger",
+      "whenNotUseful": "Wenn kein Stun nötig"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "mode": "Diamond Pot",
+  "category": "Potting / Potion-Timing",
+  "techniques": [
+    {
+      "id": "healing_potions",
+      "name": "Healing-Potionen",
+      "type": "Utility",
+      "description": "sind Haupt-Heilung in Mid/Late; sauberes Potting trennt Durchschnitts von Fortgeschrittenen.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Heilung im Kampf",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "custom_hotkeys",
+      "name": "Custom Hotkeys",
+      "type": "Utility",
+      "description": "nie Mausrad/1-9; schnelle, komfortable Hotkeys für Heilungs-Slots.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für schnelles Pot-Zugriff",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "re_potting",
+      "name": "Re-Potting üben",
+      "type": "Utility",
+      "description": "in Diamond-Pot für Geschwindigkeit, Genauigkeit und Muscle Memory.",
+      "cooldownTicks": 0,
+      "whenUseful": "Zum Üben",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

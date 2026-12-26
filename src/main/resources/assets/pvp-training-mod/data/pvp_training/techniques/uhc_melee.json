@@ -1,0 +1,33 @@
+{
+  "mode": "UHC",
+  "category": "Melee: Agro, Axe, Shielding, Gap Timing",
+  "techniques": [
+    {
+      "id": "aggro",
+      "name": "Agroen",
+      "type": "Movement",
+      "description": "hängt an Crits, Movement und Spacing: Gegner in Position bringen, in der man Druck macht.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Druckaufbau",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "shielding",
+      "name": "Shielding",
+      "type": "Stun",
+      "description": "Schild-Fähigkeit: Schaden abwehren und bessere Trade-Chancen schaffen. Schild-Delay: Basis ca. 250 ms + Ping (bei 50 Ping ca. 300 ms); über 100 Ping ca. 350 ms → Schild oft nicht lohnend, lieber melee/autohit.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Schadensabwehr",
+      "whenNotUseful": "Bei hohem Ping"
+    },
+    {
+      "id": "gap_timing",
+      "name": "Gap Timing / Healing",
+      "type": "Utility",
+      "description": "nie heilen, wenn man selbst getroffen wird; nur heilen, wenn ausreichend Distanz (dann kann er nicht schlagen – Bow/Crossbow trotzdem möglich, also ggf. Blockwand vor sich bauen); heilen nur bei drohendem Tod mit hohem Heilungs-Vorsprung.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für sicheres Heilen",
+      "whenNotUseful": "Bei niedrigem HP und nahen Gegner"
+    }
+  ]
+}

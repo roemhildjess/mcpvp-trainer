@@ -1,0 +1,33 @@
+{
+  "mode": "UHC",
+  "category": "Kit und Game Rules",
+  "techniques": [
+    {
+      "id": "natural_regeneration_off",
+      "name": "Natural Regeneration AUS",
+      "type": "Game Rule",
+      "description": "Natürliche Regeneration ist ausgeschaltet.",
+      "cooldownTicks": 0,
+      "whenUseful": "Game Rule Setup",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "map_regeneration_on",
+      "name": "Map Regeneration AN",
+      "type": "Game Rule",
+      "description": "Map Regeneration ist an.",
+      "cooldownTicks": 0,
+      "whenUseful": "Game Rule Setup",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "crafting_not_allowed",
+      "name": "Crafting nicht erlaubt",
+      "type": "Game Rule",
+      "description": "Crafting ist deaktiviert.",
+      "cooldownTicks": 0,
+      "whenUseful": "Game Rule Setup",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

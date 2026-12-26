@@ -1,0 +1,69 @@
+{
+  "mode": "Aim Training",
+  "category": "Trainingsmodi",
+  "techniques": [
+    {
+      "id": "static_targets",
+      "name": "Statische Ziele",
+      "type": "Training",
+      "description": "Fixpunkte, Kreuzhair auf Ziel.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Grundkontrolle",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "moving_targets",
+      "name": "Bewegliche Ziele",
+      "type": "Training",
+      "description": "horizontell/vertikal/zufällig.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Tracking",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "flick_training",
+      "name": "Flick-Training",
+      "type": "Training",
+      "description": "schnelles Aufsetzen auf Ziel.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Flicks",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "tracking",
+      "name": "Tracking",
+      "type": "Training",
+      "description": "Zielverfolgung ohne Streuung.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Tracking",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "reaction_time",
+      "name": "Reaktionszeit-Training",
+      "type": "Training",
+      "description": "Ziel erscheint, Reaktion messen.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Reaktionszeit",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "crosshair_control",
+      "name": "Crosshair-Kontrolle / Zielmuster",
+      "type": "Training",
+      "description": "Crosshair-Kontrolle / Zielmuster.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Zielkontrolle",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "combinations",
+      "name": "Kombinationen",
+      "type": "Training",
+      "description": "Flick + Tracking + Reaktionsserie.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Kombos",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

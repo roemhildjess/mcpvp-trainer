@@ -1,0 +1,33 @@
+{
+  "mode": "Diamond SMP",
+  "category": "Haupt-Playstyle (kämpforientiert, Utilities konservieren, Durability drainen)",
+  "techniques": [
+    {
+      "id": "passiv_offen",
+      "name": "Passiv offen sein",
+      "type": "Utility",
+      "description": "leichte Vorteile in HP holen und in jedem Exchange mindestens einen leichten Vorteil sichern; Schild am Dealstart ausnutzen: Auto-Crit mit Schild + Axt als Dealstart (bricht meist Schild oder macht guten Schaden) → beste Basis für fast jedes Deal; auch beim Rückwärts-gehen und wieder zum Axt-Wechsel: jede defensive Gelegenheit für Auto-Hit/Crit nutzen (mit Distanz, damit ein voller Treffer möglich ist).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für konservative Recherche",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "smart_chasing",
+      "name": "Smart Chasing",
+      "type": "Utility",
+      "description": "'low-risk'-Agro – Gegner's Counter/Bait-Möglichkeiten begrenzen (er kann dich beim Chaseen weben → er entkommt oder dreht Exchange/Verlust). Gegenmittel: Blöcke nutzen, um webbed zu werden, Gamesense für seine Wendung; unvorhersehbar chasen (Sprint und Sprint-Jump in unterschiedlichen Abständen, strafen); wenn er sich dreht → Web-Bait (siehe 10.3) oder neuer Auto-Hit mit Axt; Schild so viel wie möglich zur Sicherheit beim Chaseen nutzen.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für gutes Chasing",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "speed_strafing",
+      "name": "Speed Strafing und Comboing",
+      "type": "Movement",
+      "description": "mit Speed 1 wird Movement wichtiger; Strafe/Combo wirkt in einem Kit, das mehr Crits als KB-Hits priorisiert, selten – aber nützlich gegen utility-scharfe Gegner und/oder hohes Ping. Gegen utility-scharfe Gegner, die dich in Webs zwingen/baiten: Strafe-Hits einmischen, besonders wenn Schild deaktiviert → Krit-to-Combo-Umschalten, um kostenlose Treffer zu holen und Deals besser zu verketten. Gegen hohes Ping: Speed-Strafing ist der einfachste Weg gegen schlechteres Aim; Standard-Combo ist dort schwerer, aber Kombos aus W-Taps und Hit Selects können schnelle 2–3-Treffer-Kombos machen; wenn dessen KB zu schwer zu comboen ist, hinter/um ihn straffen (reduzierte KB erleichtert Bewegung um ihn); bei extra schwerem KB: Aim stören. Funktioniert meist in SMP/SP2.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Kontrolle bei hohem Ping",
+      "whenNotUseful": "Bei niedrigem Ping"
+    }
+  ]
+}

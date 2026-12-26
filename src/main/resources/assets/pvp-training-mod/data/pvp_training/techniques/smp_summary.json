@@ -1,0 +1,17 @@
+{
+  "mode": "SMP",
+  "totalTechniques": 11,
+  "techniqueIds": [
+    "kit",
+    "no_mend",
+    "first_mend",
+    "second_mend",
+    "early_armor_breaking",
+    "shielding_timing",
+    "shield_bait",
+    "shield_sacrificing",
+    "defensive_shields",
+    "aggressive_shields",
+    "shield_dancing"
+  ]
+}

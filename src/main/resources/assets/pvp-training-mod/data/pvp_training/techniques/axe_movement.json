@@ -1,0 +1,33 @@
+{
+  "mode": "Only Axe",
+  "category": "Bewegung und Spacing",
+  "techniques": [
+    {
+      "id": "target_distance",
+      "name": "Ziel-Abstand",
+      "type": "Spacing",
+      "description": "ca. 2,5 Blöcke (nah genug für Autohit, weit genug gegen Backstabs/Swaeshies).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für optimale Axt-Positionierung",
+      "whenNotUseful": "Wenn zu nah oder zu weit"
+    },
+    {
+      "id": "autohit",
+      "name": "Autohit",
+      "type": "Damage",
+      "description": "Linksklick-Spam während Schild aus, auf die Beine des Gegner zielen aus Nahkampferredne; nach Schild-Block automatisch ein Treffer; springendes Autohit = Crit (in hohem Tier eher nicht); bei niedrigen ms zuverlässig; essentiell für defensive/passive Playstyles.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für passive Damage und Schild-Durchbruch",
+      "whenNotUseful": "Bei aktiven Combos"
+    },
+    {
+      "id": "key_points",
+      "name": "Key Points",
+      "type": "Utility",
+      "description": "Linksklick spammen, tief zielen, nicht zu weit weg, kein Rückwärts-Momentum.",
+      "cooldownTicks": 0,
+      "whenUseful": "Grundlegende Axt-Technik",
+      "whenNotUseful": "Immer"
+    }
+  ]
+}

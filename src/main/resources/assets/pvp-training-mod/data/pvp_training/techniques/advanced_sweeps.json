@@ -1,0 +1,46 @@
+{
+  "mode": "Only Sword",
+  "category": "Sweeps (Advanced Sweeps)",
+  "techniques": [
+    {
+      "id": "sprint_sweep",
+      "name": "Sprint Sweep",
+      "type": "Damage",
+      "description": "W halten + Sprint, Kette: erster Treffer immer Sprinthit, danach Sweeps bis Sprint-Reset.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Für Schaden in Sprint-Ketten",
+      "whenNotUseful": "Zum Starten von Kettten"
+    },
+    {
+      "id": "w_release_sweep",
+      "name": "W-Release Sweep",
+      "type": "Damage",
+      "description": "vor jedem Schlag W loslassen → W loslassen → schlagen → W neu drücken; mittig in der Kette, nicht zum Starten.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Mittendrin in Kette",
+      "whenNotUseful": "Zum Starten"
+    },
+    {
+      "id": "single_sweep",
+      "name": "Single Sweep",
+      "type": "Damage",
+      "description": "ein einzelner Sweep, um Gegner-Fehlschlag zu verhindern; kombinierbar mit Sprinthits/Crits; gut bei nah dran, schlecht weit.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Nah dran Gegner-Fehlschlag verhindern",
+      "whenNotUseful": "Weit entfernt"
+    },
+    {
+      "id": "sweep_combo",
+      "name": "Sweep Combo",
+      "type": "Damage",
+      "description": "mit Strafe + Sweeps, weil Aiming schwer vorhersagbar ist; gut, wenn der Gegner dich nicht mehr treffen kann (hinter ihm / er verfehlt), nah; weit schlecht; besser als Sprinthits aus nah because Hit Select dann nicht möglich.",
+      "cooldownTicks": 20,
+      "minChargePercent": 85,
+      "whenUseful": "Wenn Gegner nicht mehr treffen kann",
+      "whenNotUseful": "Weit entfernt"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "mode": "Mace",
+  "category": "Defensive / Movement / Counters",
+  "techniques": [
+    {
+      "id": "shield_piercing",
+      "name": "Shield Piercing",
+      "type": "Stun",
+      "description": "mit Elytra direkt in die Hitbox des Gegners fliegen und als man ihn durchquert mace schlagen → man ist in seiner Hitbox, Schild registriert nicht richtig → Treffer verbindet; gegen schild-lastige Spieler, überrascht, best bei schnellen Luftvorfahren mit präzisem Timing.",
+      "cooldownTicks": 0,
+      "whenUseful": "Gegen schild-lastige Spieler",
+      "whenNotUseful": "Ohne Elytra"
+    },
+    {
+      "id": "damage_carry",
+      "name": "Damage Carry",
+      "type": "Movement",
+      "description": "Bewegung ~0,5 Blöcke/Tick → Speed 'carry' Schaden in den Treffer; Bewegungsgeschwindigkeit kontrolliert, wie viel Schaden beim Mace-Treffer weitergegeben wird; besonders bei Elytra-Flügen/Dive-Bombs mit konstanter Geschwindigkeit; Zu schnell Bremsen = Effekt greift nicht zu früh bzw. übertrifft nicht; kombinieren mit Shield Piercing oder Dive Bombing → deutlich tödlicher.",
+      "cooldownTicks": 0,
+      "whenUseful": "Bei Elytra-Flügen und konstantem Speed",
+      "whenNotUseful": "Bei bodengebundenem Kampf"
+    }
+  ]
+}

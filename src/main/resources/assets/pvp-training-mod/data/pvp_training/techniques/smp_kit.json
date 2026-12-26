@@ -1,0 +1,24 @@
+{
+  "mode": "SMP",
+  "category": "Kit und Grundlagen",
+  "techniques": [
+    {
+      "id": "kit",
+      "name": "Kit",
+      "type": "Kit",
+      "description": "volle Netherite-Rüstung (Prot 4, Unbreaking 3, Mending, Feather Falling 4, Swift Sneak 3), maxed Netherite-Axt, maxed Schild, 2 maxed Netherite-Schwerter (ein ohne KB, eines KB1), Strength-II- und Swiftness-II-Potionen, verlängerte Fire Resistance, 3 Stacks Ender Pearls, 2 Stacks Golden Apples, 1 Totem of Undying.",
+      "cooldownTicks": 0,
+      "whenUseful": "Als Start-Kit",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "no_mend",
+      "name": "No Mend",
+      "type": "Rule",
+      "description": "keine XP-Flaschen beim Üben, damit Runden nicht zu lang sind; Skill Ceiling (Strategie, die max. ausgeübt besser ist als alle anderen); Mindset ohne Ausreden ('sehr hohes Ping' etc.).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für schnellere Runden",
+      "whenNotUseful": "Immerwährendes Üben"
+    }
+  ]
+}

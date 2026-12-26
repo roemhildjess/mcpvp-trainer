@@ -1,0 +1,33 @@
+{
+  "mode": "Diamond SMP",
+  "category": "Kit, Lern- und Praxis-Hinweise",
+  "techniques": [
+    {
+      "id": "kit",
+      "name": "Kit (DSMP)",
+      "type": "Kit",
+      "description": "Netzwerk-/Rüstung setzt auf Kern-Features; Basiskit fokussiert auf praktizierbare Features, die in reale Kits übergehen (kein 'realistisches' Preisschild-Kit). Konkrete Parameter (Blocktyp, Water/Pearl/Apotheke-Anzahl, Rüstung/Stärke) sind guide-spezifisch und im Mod konfigurierbar.",
+      "cooldownTicks": 0,
+      "whenUseful": "Als Start-Kit",
+      "whenNotUseful": "Immer"
+    },
+    {
+      "id": "learning_order",
+      "name": "Lern-Reihenfolge",
+      "type": "Rule",
+      "description": "zuerst Schild-Grundlagen (wann schielden, Schild ausnutzen) – empfohlen in TL SMP üben; danach Gamesense. Alternativ UHC, um Web-Techniken und Disengagen zu lernen.",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Lernstart",
+      "whenNotUseful": "Immerwährendes Üben"
+    },
+    {
+      "id": "practice",
+      "name": "Praxis",
+      "type": "Rule",
+      "description": "gegen gleiche/höhere Spieler viel üben, Verlieren nicht fürchten (schwächste Fähigkeit üben); High-Skill-Ceiling-Strategie üben, auch wenn man schlecht spielt; Mindset ohne Ausreden ('hohes Ping' etc.).",
+      "cooldownTicks": 0,
+      "whenUseful": "Für Übung",
+      "whenNotUseful": "Immerwährendes Üben"
+    }
+  ]
+}
