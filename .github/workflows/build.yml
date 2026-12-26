@@ -23,37 +23,17 @@ jobs:
           distribution: 'microsoft'
           cache: 'gradle'
 
-      # 3. Gradle Wrapper sicherstellen
-      - name: Setup Gradle Wrapper
-        uses: gradle/wrapper-assistant@v3
+      # 3. Gradle Build ausführen (offizielle Action)
+      - name: Build with Gradle
+        uses: gradle/gradle-build-action@v3
         with:
-         .gradle-version: '8.10'
+         Gradle-version: '8.10'
+          arguments: 'runClient --no-daemon --stop-after-compile'
 
-      # 4. Gradle Cache cachen (performance)
-      - name: Cache Gradle cache
-        uses: actions/cache@v4
-        with:
-          path: |
-            ~/.gradle/caches
-            ~/.gradle/wrapper
-          key: ${{ runner.os }}-gradle-${{ hashFiles('**/gradle-wrapper.properties') }}
-          restore-keys: |
-            ${{ runner.os }}-gradle-
-
-      # 5. Build ausführen
-      - name: Build with Gradle Loom
-        working-directory: .
-        run: |
-          chmod +x gradlew
-          ./gradlew runClient --no-daemon --stop-after-compile 2>&1 | tee build.log
-
-      # 6. Artefakte hochladen (optional)
-      - name: Upload build artifacts
+      # 4. (Optional) Build-Logs hochladen
+      - name: Upload build logs
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: pvp-training-mod-build
-          path: |
-            build/logs/**/*
-            build/libs/**/*
-            .gradle/caches/**/*
+          name: pvp-training-mod-logs
+          path: build.log
