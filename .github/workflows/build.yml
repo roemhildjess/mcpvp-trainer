@@ -1,0 +1,59 @@
+name: Build PvP Training Mod
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      # 1. Repository auschecken
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 2. Java 21 JDK installieren
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'microsoft'
+          cache: 'gradle'
+
+      # 3. Gradle Wrapper sicherstellen
+      - name: Setup Gradle Wrapper
+        uses: gradle/wrapper-assistant@v3
+        with:
+         .gradle-version: '8.10'
+
+      # 4. Gradle Cache cachen (performance)
+      - name: Cache Gradle cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: ${{ runner.os }}-gradle-${{ hashFiles('**/gradle-wrapper.properties') }}
+          restore-keys: |
+            ${{ runner.os }}-gradle-
+
+      # 5. Build ausführen
+      - name: Build with Gradle Loom
+        working-directory: .
+        run: |
+          chmod +x gradlew
+          ./gradlew runClient --no-daemon --stop-after-compile 2>&1 | tee build.log
+
+      # 6. Artefakte hochladen (optional)
+      - name: Upload build artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pvp-training-mod-build
+          path: |
+            build/logs/**/*
+            build/libs/**/*
+            .gradle/caches/**/*
