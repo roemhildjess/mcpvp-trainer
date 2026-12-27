@@ -1,18 +1,7 @@
-buildscript {
-    repositories {
-        mavenCentral()
-        maven { url = "https://maven.fabricmc.net" }
-    }
-    dependencies {
-        classpath 'net.fabricmc:fabric-loom:1.6.0'
-    }
-}
-
 plugins {
     id 'java'
+    id 'fabric-loom' version '1.5.11'
 }
-
-apply plugin: 'fabric-loom'
 
 repositories {
     mavenCentral()
