@@ -1,26 +1,29 @@
 package com.example.pvpmod.network;
 
 import com.example.pvpmod.PvpMod;
-import com.example.pvpmod.technique.TechniqueRegistry;
 import com.example.pvpmod.server.TrainingManager;
+import com.example.pvpmod.technique.TechniqueRegistry;
 import net.minecraft.network.FriendlyByteBuf;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 
 /**
- * Custom packets for client-server communication.
+ * Packet identifiers and codecs retained for the existing packet data model.
+ *
+ * Note: this class does not register Fabric play payload handlers. The current
+ * project must migrate to CustomPacketPayload/PayloadTypeRegistry before these
+ * packet objects can be sent over a live 26.2 connection.
  */
-public class PvpPackets {
+public final class PvpPackets {
+    public static final Identifier START_TRAINING =
+            Identifier.fromNamespaceAndPath(PvpMod.MOD_ID, "start_training");
+    public static final Identifier STOP_TRAINING =
+            Identifier.fromNamespaceAndPath(PvpMod.MOD_ID, "stop_training");
+    public static final Identifier TRAINING_RESULT =
+            Identifier.fromNamespaceAndPath(PvpMod.MOD_ID, "training_result");
 
-    public static final ResourceLocation START_TRAINING =
-            new ResourceLocation(PvpMod.MOD_ID, "start_training");
-    public static final ResourceLocation STOP_TRAINING =
-            new ResourceLocation(PvpMod.MOD_ID, "stop_training");
-    public static final ResourceLocation TRAINING_RESULT =
-            new ResourceLocation(PvpMod.MOD_ID, "training_result");
+    private PvpPackets() {
+    }
 
-    /**
-     * Client sends: mode + techniqueId to start a training session.
-     */
     public static class StartTrainingC2S {
         public final String mode;
         public final String techniqueId;
@@ -30,28 +33,26 @@ public class PvpPackets {
             this.techniqueId = techniqueId;
         }
 
-        public static void encode(StartTrainingC2S pkt, FriendlyByteBuf buf) {
-            buf.writeUtf(pkt.mode);
-            buf.writeUtf(pkt.techniqueId);
+        public static void encode(StartTrainingC2S packet, FriendlyByteBuf buffer) {
+            buffer.writeUtf(packet.mode);
+            buffer.writeUtf(packet.techniqueId);
         }
 
-        public static StartTrainingC2S decode(FriendlyByteBuf buf) {
-            return new StartTrainingC2S(buf.readUtf(), buf.readUtf());
+        public static StartTrainingC2S decode(FriendlyByteBuf buffer) {
+            return new StartTrainingC2S(buffer.readUtf(), buffer.readUtf());
         }
 
-        public static void handle(StartTrainingC2S pkt, net.minecraft.server.level.ServerPlayer player) {
-            if (!TechniqueRegistry.contains(pkt.mode, pkt.techniqueId)) {
-                System.out.println("[PvP] Unknown technique: " + pkt.mode + ":" + pkt.techniqueId);
+        public static void handle(StartTrainingC2S packet, net.minecraft.server.level.ServerPlayer player) {
+            if (!TechniqueRegistry.contains(packet.mode, packet.techniqueId)) {
+                System.out.println("[PvP] Unknown technique: " + packet.mode + ":" + packet.techniqueId);
                 return;
             }
-            TrainingManager.get().startSession(player.getUUID().toString(), pkt.mode, pkt.techniqueId);
-            System.out.println("[PvP] Training started: " + pkt.mode + " / " + pkt.techniqueId);
+            TrainingManager.get().startSession(
+                    player.getUUID().toString(), packet.mode, packet.techniqueId);
+            System.out.println("[PvP] Training started: " + packet.mode + " / " + packet.techniqueId);
         }
     }
 
-    /**
-     * Server sends: success + duration for a completed attempt.
-     */
     public static class TrainingResultS2C {
         public final String mode;
         public final String techniqueId;
@@ -65,21 +66,21 @@ public class PvpPackets {
             this.durationMs = durationMs;
         }
 
-        public static void encode(TrainingResultS2C pkt, FriendlyByteBuf buf) {
-            buf.writeUtf(pkt.mode);
-            buf.writeUtf(pkt.techniqueId);
-            buf.writeBoolean(pkt.success);
-            buf.writeLong(pkt.durationMs);
+        public static void encode(TrainingResultS2C packet, FriendlyByteBuf buffer) {
+            buffer.writeUtf(packet.mode);
+            buffer.writeUtf(packet.techniqueId);
+            buffer.writeBoolean(packet.success);
+            buffer.writeLong(packet.durationMs);
         }
 
-        public static TrainingResultS2C decode(FriendlyByteBuf buf) {
-            return new TrainingResultS2C(buf.readUtf(), buf.readUtf(), buf.readBoolean(), buf.readLong());
+        public static TrainingResultS2C decode(FriendlyByteBuf buffer) {
+            return new TrainingResultS2C(
+                    buffer.readUtf(), buffer.readUtf(), buffer.readBoolean(), buffer.readLong());
         }
 
-        public static void handle(TrainingResultS2C pkt, net.minecraft.client.Minecraft client) {
-            // Client-side: update stats UI
-            System.out.println("[PvP] Result: " + pkt.mode + "/" + pkt.techniqueId
-                    + " success=" + pkt.success + " time=" + pkt.durationMs + "ms");
+        public static void handle(TrainingResultS2C packet, net.minecraft.client.Minecraft client) {
+            System.out.println("[PvP] Result: " + packet.mode + "/" + packet.techniqueId
+                    + " success=" + packet.success + " time=" + packet.durationMs + "ms");
         }
     }
 }
