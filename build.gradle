@@ -1,13 +1,23 @@
+buildscript {
+    repositories {
+        mavenCentral()
+        maven { url = "https://maven.fabricmc.net" }
+    }
+    dependencies {
+        classpath 'net.fabricmc:loom:1.5.11'
+    }
+}
+
 plugins {
     id 'java'
 }
+
+apply plugin: 'fabric-loom'
 
 repositories {
     mavenCentral()
     maven { url = "https://maven.fabricmc.net" }
 }
-
-apply plugin: 'fabric-loom'
 
 modVersion = '1.0.0'
 modId = 'pvp-training-mod'
@@ -15,6 +25,4 @@ mcVersion = '1.26.2'
 
 dependencies {
     implementation 'net.fabricmc:fabric-api:0.62.0+1.26.2'
-    minecraft 'net.fabricmc:minecraft:1.26.2+build.10'
-    mappings 'net.fabricmc:yarn:1.26.2+build.10'
 }
